@@ -1,34 +1,12 @@
-# Retro Futurism
+# `retro-futurism`（复古未来主义风）
 
-## Intent
+## 锁定基因（Style Genes）
+原子时代博览会丝网招贴，深青蓝、宇航橙和暖米白三色平涂。圆角金属与流线造型用硬边明暗面概括，轻微油墨磨损。粗斜体带削角，副文紧凑。
 
-Create a nostalgic-yet-modern poster blending vintage space-age optimism, analog technology, warm gradients, and contemporary polish.
+## 开放变量（Theme Variables）
+把主题里一件熟悉的东西想象成巨型未来设施。从低处看弧形机身掠过画边，令一道轨道、光束或信号从功能部位发出，越过地平线收束到远处。用一枚极小剪影交代尺度，明暗大面之间只留几道重复刻线。星芒只出现在轨迹转折处，避免天体图标大集合。
 
-## Typography
+**字与信息**。标题的前倾角度跟随发射方向，横画舒展，长题分行错开起点。把原文中的日期或地点作为航线终点般的第二重心，正文用正体高反差排在深色整面。
 
-- Use rounded geometric type, vintage sci-fi display, or clean sans-serif with retro spacing.
-- Keep typography bold and readable.
-- Use small metadata like a vintage label or mission tag.
-
-## Palette
-
-Burnt orange, cream, teal, midnight blue, mustard, dusty pink, chrome, warm sunset gradients.
-
-## Imagery
-
-Planets, orbits, grids, retro screens, chrome devices, star fields, sunrise horizons, analog machinery.
-
-## Texture / Material
-
-Film grain, airbrush gradients, screenprint dots, old paper, chrome, CRT glow.
-
-## Composition Rules
-
-- Combine vintage motifs with modern spacing.
-- Use one strong retro-future symbol.
-- Keep the poster optimistic, cinematic, and clean.
-- Avoid pure nostalgia by preserving contemporary hierarchy.
-
-## Avoid
-
-Overcrowded space clichés, unreadable novelty fonts, excessive stars, cheap synthwave tropes, and muddy retro colors.
+## 触发锚词
+`原子时代三色丝网平涂`、`仰视流线巨构`、`近宽远窄的轨迹`、`削角粗斜体`

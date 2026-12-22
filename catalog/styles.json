@@ -991,123 +991,183 @@
       "type": "edit-recipe"
     },
     {
-      "key": "art-deco-luxe",
+      "key": "botanical-stamp-pun",
       "skill_id": "poster-generator",
-      "title": "Art Deco Luxe",
+      "title": "`botanical-stamp-pun`（印章拼形极简风）",
       "type": "poster-style"
     },
     {
-      "key": "bauhaus-modular",
+      "key": "cinematic-contrast",
       "skill_id": "poster-generator",
-      "title": "Bauhaus Modular",
+      "title": "`cinematic-contrast`（电影双情绪叙事风）",
       "type": "poster-style"
     },
     {
-      "key": "botanical-premium",
+      "key": "cutout-layer-reveal",
       "skill_id": "poster-generator",
-      "title": "Botanical Premium",
+      "title": "`cutout-layer-reveal`（切纸翻层揭秘风）",
       "type": "poster-style"
     },
     {
-      "key": "cinematic-key-art",
+      "key": "dark-brush-impact",
       "skill_id": "poster-generator",
-      "title": "Cinematic Key Art",
+      "title": "`dark-brush-impact`（暗调笔刷冲击风）",
       "type": "poster-style"
     },
     {
-      "key": "constructivist-impact",
+      "key": "doodle-sticker-board",
       "skill_id": "poster-generator",
-      "title": "Constructivist Impact",
+      "title": "`doodle-sticker-board`（手绘涂鸦贴纸风）",
       "type": "poster-style"
     },
     {
-      "key": "data-editorial",
+      "key": "editorial-hero-photo",
       "skill_id": "poster-generator",
-      "title": "Data Editorial",
+      "title": "`editorial-hero-photo`（编辑型大主体商业摄影风）",
       "type": "poster-style"
     },
     {
-      "key": "editorial-collage",
+      "key": "envelope-card-suite",
       "skill_id": "poster-generator",
-      "title": "Editorial Collage",
-      "type": "poster-style"
-    },
-    {
-      "key": "futurist-gradient",
-      "skill_id": "poster-generator",
-      "title": "Futurist Gradient",
+      "title": "`envelope-card-suite`（信封框景邀请函风）",
       "type": "poster-style"
     },
     {
       "key": "glassmorphism-ui",
       "skill_id": "poster-generator",
-      "title": "Glassmorphism UI",
+      "title": "`glassmorphism-ui`（柔光毛玻璃界面风）",
       "type": "poster-style"
     },
     {
-      "key": "hyperreal-product",
+      "key": "gouache-storybook",
       "skill_id": "poster-generator",
-      "title": "Hyperreal Product",
+      "title": "`gouache-storybook`（明亮水粉绘本风）",
       "type": "poster-style"
     },
     {
-      "key": "japanese-ma",
+      "key": "graphic-brutalism",
       "skill_id": "poster-generator",
-      "title": "Japanese Ma",
+      "title": "`graphic-brutalism`（粗野平面拼贴风）",
       "type": "poster-style"
     },
     {
-      "key": "luxury-minimal",
+      "key": "inflatable-transparent-pop",
       "skill_id": "poster-generator",
-      "title": "Luxury Minimal",
+      "title": "`inflatable-transparent-pop`（透明充气波普展风）",
       "type": "poster-style"
     },
     {
-      "key": "monochrome-typographic",
+      "key": "ink-wash-editorial",
       "skill_id": "poster-generator",
-      "title": "Monochrome Typographic",
+      "title": "`ink-wash-editorial`（东方水墨留白风）",
       "type": "poster-style"
     },
     {
-      "key": "neo-brutalist",
+      "key": "japanese-ma-minimal",
       "skill_id": "poster-generator",
-      "title": "Neo-Brutalist",
+      "title": "`japanese-ma-minimal`（日式留白禅意风）",
       "type": "poster-style"
     },
     {
-      "key": "organic-craft",
+      "key": "kinetic-action-type",
       "skill_id": "poster-generator",
-      "title": "Organic Craft",
+      "title": "`kinetic-action-type`（动感巨字景深摄影风）",
       "type": "poster-style"
     },
     {
-      "key": "pop-commercial",
+      "key": "liquid-mineral-tech",
       "skill_id": "poster-generator",
-      "title": "Pop Commercial",
+      "title": "`liquid-mineral-tech`（暗调光影流体科技风）",
+      "type": "poster-style"
+    },
+    {
+      "key": "luxury-editorial",
+      "skill_id": "poster-generator",
+      "title": "`luxury-editorial`（高奢思辨杂志风）",
+      "type": "poster-style"
+    },
+    {
+      "key": "magazine-type-layer",
+      "skill_id": "poster-generator",
+      "title": "`magazine-type-layer`（杂志巨字穿插摄影风）",
+      "type": "poster-style"
+    },
+    {
+      "key": "masked-letter-window",
+      "skill_id": "poster-generator",
+      "title": "`masked-letter-window`（镂空字窗叙事风）",
+      "type": "poster-style"
+    },
+    {
+      "key": "narrative-scroll-paint",
+      "skill_id": "poster-generator",
+      "title": "`narrative-scroll-paint`（留白描金长卷画报风）",
+      "type": "poster-style"
+    },
+    {
+      "key": "object-map-route",
+      "skill_id": "poster-generator",
+      "title": "`object-map-route`（物面画布叙事风）",
+      "type": "poster-style"
+    },
+    {
+      "key": "pop-burst-commercial",
+      "skill_id": "poster-generator",
+      "title": "`pop-burst-commercial`（高饱和波普爆炸风）",
+      "type": "poster-style"
+    },
+    {
+      "key": "quiet-window-luxury",
+      "skill_id": "poster-generator",
+      "title": "`quiet-window-luxury`（自然光留白高级风）",
       "type": "poster-style"
     },
     {
       "key": "retro-futurism",
       "skill_id": "poster-generator",
-      "title": "Retro Futurism",
+      "title": "`retro-futurism`（复古未来主义风）",
+      "type": "poster-style"
+    },
+    {
+      "key": "retro-kraft-collage",
+      "skill_id": "poster-generator",
+      "title": "`retro-kraft-collage`（复古纸张拼贴风）",
       "type": "poster-style"
     },
     {
       "key": "risograph-zine",
       "skill_id": "poster-generator",
-      "title": "Risograph Zine",
+      "title": "`risograph-zine`（孔版油墨志风）",
       "type": "poster-style"
     },
     {
-      "key": "surreal-3d-editorial",
+      "key": "screenprint-silhouette",
       "skill_id": "poster-generator",
-      "title": "Surreal 3D Editorial",
+      "title": "`screenprint-silhouette`（丝网版画剪影隐喻风）",
       "type": "poster-style"
     },
     {
-      "key": "swiss-editorial",
+      "key": "surreal-macro-scale",
       "skill_id": "poster-generator",
-      "title": "Swiss Editorial",
+      "title": "`surreal-macro-scale`（超现实微距尺度隐喻风）",
+      "type": "poster-style"
+    },
+    {
+      "key": "tactile-clay-diorama",
+      "skill_id": "poster-generator",
+      "title": "`tactile-clay-diorama`（黏土微缩立体书风）",
+      "type": "poster-style"
+    },
+    {
+      "key": "torn-horizon-travel",
+      "skill_id": "poster-generator",
+      "title": "`torn-horizon-travel`（撕纸地平线画报风）",
+      "type": "poster-style"
+    },
+    {
+      "key": "watercolor-field-notes",
+      "skill_id": "poster-generator",
+      "title": "`watercolor-field-notes`（水彩博物手记风）",
       "type": "poster-style"
     }
   ],

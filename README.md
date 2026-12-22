@@ -10,12 +10,12 @@
 
 ## 收录统计
 
-- 独立安装 Skill：89
+- 独立安装 Skill：110
 - 上游来源：16
-- Wibi Style Skills：52
+- Wibi Style Skills：73
 - Image Style Transfer 内部风格预设：80
 - Anime Restyle 动漫风格 key：71
-- Poster Generator 版式：20
+- Poster Generator 版式：30
 - Photo Editing Craft 修图配方：14
 
 [全部风格图鉴](docs/STYLES.md) · [安装教程](docs/INSTALL.md) · [上游来源和许可](docs/SOURCES.md) · [维护文档](docs/MAINTENANCE.md) · [效果对照模板](docs/STYLE-COMPARISON.md) · [人像光影与糖水片指南](docs/PORTRAIT-LIGHTING.md)
@@ -29,15 +29,15 @@
 | <img src="previews/wibi-style/alt-manga-avatar.jpg" width="145" alt="Wibi Style · 粗线条漫画头像"> | Wibi Style · 粗线条漫画头像 | [alt-manga-avatar](skills/alt-manga-avatar/SKILL.md) |
 | <img src="previews/wibi-style/art-print-poster.jpg" width="145" alt="Wibi Style · 蜡笔手绘头像"> | Wibi Style · 蜡笔手绘头像 | [art-print-poster](skills/art-print-poster/SKILL.md) |
 | <img src="previews/wibi-style/blue-ink-fashion-croquis.jpg" width="145" alt="Wibi Style · 蓝墨长比例时装速写"> | Wibi Style · 蓝墨长比例时装速写 | [blue-ink-fashion-croquis](skills/blue-ink-fashion-croquis/SKILL.md) |
+| <img src="previews/wibi-style/blue-ink-line-sketch-portrait.jpg" width="145" alt="Wibi Style · 天蓝底黑墨线描肖像"> | Wibi Style · 天蓝底黑墨线描肖像 | [blue-ink-line-sketch-portrait](skills/blue-ink-line-sketch-portrait/SKILL.md) |
 | <img src="previews/wibi-style/blue-paper-manga-type.jpg" width="145" alt="Wibi Style · 蓝纸漫画大字海报"> | Wibi Style · 蓝纸漫画大字海报 | [blue-paper-manga-type](skills/blue-paper-manga-type/SKILL.md) |
 | <img src="previews/wibi-style/blue-retro-print.jpg" width="145" alt="Wibi Style · 蓝底复古印刷"> | Wibi Style · 蓝底复古印刷 | [blue-retro-print](skills/blue-retro-print/SKILL.md) |
 | <img src="previews/wibi-style/bold-line-fashion.jpg" width="145" alt="Wibi Style · 粗线手绘穿搭插画"> | Wibi Style · 粗线手绘穿搭插画 | [bold-line-fashion](skills/bold-line-fashion/SKILL.md) |
-| <img src="previews/wibi-style/clear-sky-urban-cel.jpg" width="145" alt="Wibi Style · 晴空都市赛璐璐"> | Wibi Style · 晴空都市赛璐璐 | [clear-sky-urban-cel](skills/clear-sky-urban-cel/SKILL.md) |
-| <img src="previews/wibi-style/cold-blue-glitch-anime.jpg" width="145" alt="Wibi Style · 冷蓝失真动漫"> | Wibi Style · 冷蓝失真动漫 | [cold-blue-glitch-anime](skills/cold-blue-glitch-anime/SKILL.md) |
-| <img src="previews/wibi-style/crayon-flat-naive.jpg" width="145" alt="Wibi Style · 蜡笔极简扁平画"> | Wibi Style · 蜡笔极简扁平画 | [crayon-flat-naive](skills/crayon-flat-naive/SKILL.md) |
-| <img src="previews/wibi-style/cream-home-sketch.jpg" width="145" alt="Wibi Style · 奶油纸复古家居速写"> | Wibi Style · 奶油纸复古家居速写 | [cream-home-sketch](skills/cream-home-sketch/SKILL.md) |
-| <img src="previews/wibi-style/cream-paper-doodle.jpg" width="145" alt="Wibi Style · 奶油纸涂鸦漫画"> | Wibi Style · 奶油纸涂鸦漫画 | [cream-paper-doodle](skills/cream-paper-doodle/SKILL.md) |
-| <img src="previews/wibi-style/dark-red-black-cel-shaded.jpg" width="145" alt="Wibi Style · 暗夜红黑赛璐璐"> | Wibi Style · 暗夜红黑赛璐璐 | [dark-red-black-cel-shaded](skills/dark-red-black-cel-shaded/SKILL.md) |
+| <img src="previews/wibi-style/bw-editorial-resume-portrait.jpg" width="145" alt="Wibi Style · 黑白极简职业肖像"> | Wibi Style · 黑白极简职业肖像 | [bw-editorial-resume-portrait](skills/bw-editorial-resume-portrait/SKILL.md) |
+| <img src="previews/wibi-style/bw-screentone-manga-portrait.jpg" width="145" alt="Wibi Style · 黑白网点漫画肖像"> | Wibi Style · 黑白网点漫画肖像 | [bw-screentone-manga-portrait](skills/bw-screentone-manga-portrait/SKILL.md) |
+| <img src="previews/wibi-style/candy-big-head.jpg" width="145" alt="Wibi Style · 糖果大头头像"> | Wibi Style · 糖果大头头像 | [candy-big-head](skills/candy-big-head/SKILL.md) |
+| <img src="previews/wibi-style/cinematic-film-still-iwai.jpg" width="145" alt="Wibi Style · 电影剧照大片·岩井俊二版"> | Wibi Style · 电影剧照大片·岩井俊二版 | [cinematic-film-still-iwai](skills/cinematic-film-still-iwai/SKILL.md) |
+| <img src="previews/wibi-style/cinematic-film-still-kitano.jpg" width="145" alt="Wibi Style · 电影剧照大片·北野武版"> | Wibi Style · 电影剧照大片·北野武版 | [cinematic-film-still-kitano](skills/cinematic-film-still-kitano/SKILL.md) |
 
 [查看全部 Wibi Style 风格](docs/STYLES.md#wibi-style-视觉风格)
 
@@ -66,7 +66,7 @@
 | [人像光影](docs/STYLES.md) | 1 | 闪光灯补光、逆光重建与自然肤色 |
 | [人像布光](docs/STYLES.md) | 1 | 柔雾糖水片、直闪和摄影光位配方 |
 | [人像精修](docs/STYLES.md) | 1 | 光线迁移、人物保真与背景融合 |
-| [创意风格](docs/STYLES.md) | 52 | 漫画、胶片、印刷和实验视觉 |
+| [创意风格](docs/STYLES.md) | 73 | 漫画、胶片、印刷和实验视觉 |
 | [动漫插画](docs/STYLES.md) | 1 | 动漫、国风、数字绘画 |
 | [商业人像精修](docs/STYLES.md) | 1 | 十种精修模式、身份保护、换景与扩图 |
 | [杂志排版](docs/STYLES.md) | 4 | 旅行画册、视觉日记与系列海报 |

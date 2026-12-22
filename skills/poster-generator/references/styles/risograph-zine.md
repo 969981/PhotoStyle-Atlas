@@ -1,34 +1,12 @@
-# Risograph Zine
+# `risograph-zine`（孔版油墨志风）
 
-## Intent
+## 锁定基因（Style Genes）
+平整暖白再生纸，钴蓝、荧光粉、柠檬黄三版孔版油墨。主体为蓝版半调摄影，标题是实心粗字带滚筒露白，粉版向一侧轻微错位。构图端正，字面水平。
 
-Create a vibrant independent-publishing poster with limited ink colors, grainy overprint, handmade imperfection, and zine energy.
+## 开放变量（Theme Variables）
+从题材找一种会扩散、旋转或层叠的形。把它放大成跨过主体与纸白的第二色印版，在半调暗处叠出紫色或绿色，纸白处保留亮原色。让图像里的一小段动作延伸到标题行间，形成共同轮廓。留出一块未经印刷的纸面作对比，避免整页套复古颗粒滤镜。
 
-## Typography
+**字与信息**。标题短行靠齐同一版边，错版只在大字外缘。日期与标题形成大小呼应，地点及小字只走深色单版。若有贴纸文案，让贴纸从版心向外伸，文字落在宽阔内侧。并列短词连同原有标点按行引用，分隔符不重不漏。
 
-- Use friendly bold sans-serif, hand-rendered display type, or typewriter/mono accents.
-- Keep copy short and punchy.
-- Allow slight misregistration or handmade unevenness.
-
-## Palette
-
-Limited riso inks: fluorescent pink, orange, soy blue, teal, sunflower yellow, purple, black, cream paper.
-
-## Imagery
-
-Simple illustrations, doodles, icons, cutouts, hand marks, pattern blocks, rough shapes.
-
-## Texture / Material
-
-Risograph grain, overprint, misregistration, paper fibers, ink speckle, scan texture.
-
-## Composition Rules
-
-- Use 2-3 ink colors maximum.
-- Embrace print imperfection but keep hierarchy readable.
-- Use playful blocks and repeated motifs.
-- Make it feel locally printed and tactile.
-
-## Avoid
-
-Polished corporate gradients, too many colors, unreadable handwriting, messy doodle overload, and glossy 3D effects.
+## 触发锚词
+`三色大豆油墨套印`、`蓝色半调照片与透明叠色`、`实心干墨标题微错版`、`单版清晰小字`

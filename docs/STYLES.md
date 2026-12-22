@@ -5,28 +5,45 @@
 
 ## Wibi Style 视觉风格
 
-包含全部 52 个独立 Skill，保留每个目录内的 LICENSE 与 NOTICE。
+包含全部 73 个独立 Skill，保留每个目录内的 LICENSE 与 NOTICE。
 
 | 预览 | 风格与特征 | Skill 文件 |
 | --- | --- | --- |
 | <img src="../previews/wibi-style/alt-manga-avatar.jpg" width="180" alt="Wibi Style · 粗线条漫画头像"> | **Wibi Style · 粗线条漫画头像**<br>Wibi Style 官方视觉风格：把一张照片转换成粗线条漫画头像。正面或半侧脸的自拍。适用于用户要求粗线条漫画头像，或明确调用 $alt-manga-avatar 时。 | [alt-manga-avatar](../skills/alt-manga-avatar/SKILL.md) |
 | <img src="../previews/wibi-style/art-print-poster.jpg" width="180" alt="Wibi Style · 蜡笔手绘头像"> | **Wibi Style · 蜡笔手绘头像**<br>Wibi Style 官方视觉风格：把一张照片转换成蜡笔手绘头像。五官清楚、表情有记忆点的自拍。适用于用户要求蜡笔手绘头像，或明确调用 $art-print-poster 时。 | [art-print-poster](../skills/art-print-poster/SKILL.md) |
 | <img src="../previews/wibi-style/blue-ink-fashion-croquis.jpg" width="180" alt="Wibi Style · 蓝墨长比例时装速写"> | **Wibi Style · 蓝墨长比例时装速写**<br>Wibi Style 官方视觉风格：把一张照片转换成蓝墨长比例时装速写。适合单人全身或半身穿搭照片，重绘为奶油纸底、长比例折面与断续钴蓝线条的时装速写手稿；半身照不补腿脚。适用于用户要求蓝墨长比例时装速写，或明确调用 $blue-ink-fashion-cro | [blue-ink-fashion-croquis](../skills/blue-ink-fashion-croquis/SKILL.md) |
+| <img src="../previews/wibi-style/blue-ink-line-sketch-portrait.jpg" width="180" alt="Wibi Style · 天蓝底黑墨线描肖像"> | **Wibi Style · 天蓝底黑墨线描肖像**<br>Wibi Style 官方视觉风格：把一张照片转换成天蓝底黑墨线描肖像。适合单人自拍、室内半身、车窗随手拍或街角抓拍，重绘为 1:1 方形天蓝底黑墨线描肖像，粗黑发团配极细游丝线与淡青花草涂鸦。适用于用户要求天蓝底黑墨线描肖像，或明确调用 $blue-ink- | [blue-ink-line-sketch-portrait](../skills/blue-ink-line-sketch-portrait/SKILL.md) |
 | <img src="../previews/wibi-style/blue-paper-manga-type.jpg" width="180" alt="Wibi Style · 蓝纸漫画大字海报"> | **Wibi Style · 蓝纸漫画大字海报**<br>Wibi Style 官方视觉风格：把一张照片转换成蓝纸漫画大字海报。适合动作和穿搭清楚的人物日常照片，绘成蓝纸漫画海报；按照片设计英文大字，让人物与文字形成遮挡或承托。适用于用户要求蓝纸漫画大字海报，或明确调用 $blue-paper-manga-type  | [blue-paper-manga-type](../skills/blue-paper-manga-type/SKILL.md) |
 | <img src="../previews/wibi-style/blue-retro-print.jpg" width="180" alt="Wibi Style · 蓝底复古印刷"> | **Wibi Style · 蓝底复古印刷**<br>Wibi Style 官方视觉风格：把一张照片转换成蓝底复古印刷。轮廓和神态清楚的人物照片。适用于用户要求蓝底复古印刷，或明确调用 $blue-retro-print 时。 | [blue-retro-print](../skills/blue-retro-print/SKILL.md) |
 | <img src="../previews/wibi-style/bold-line-fashion.jpg" width="180" alt="Wibi Style · 粗线手绘穿搭插画"> | **Wibi Style · 粗线手绘穿搭插画**<br>Wibi Style 官方视觉风格：把一张照片转换成粗线手绘穿搭插画。适合穿搭轮廓和动作清楚的人像、街拍及坐姿照片，转换成浅灰留白与黑色轮廓的时装角色插画。适用于用户要求粗线手绘穿搭插画，或明确调用 $bold-line-fashion 时。 | [bold-line-fashion](../skills/bold-line-fashion/SKILL.md) |
+| <img src="../previews/wibi-style/bw-editorial-resume-portrait.jpg" width="180" alt="Wibi Style · 黑白极简职业肖像"> | **Wibi Style · 黑白极简职业肖像**<br>Wibi Style 官方视觉风格：把一张照片转换成黑白极简职业肖像。适合单人证件照、日常自拍或生活半身照，拍成 3:4 黑白银盐杂志感职业肖像，保留真实五官与眼镜。适用于用户要求黑白极简职业肖像，或明确调用 $bw-editorial-resume-port | [bw-editorial-resume-portrait](../skills/bw-editorial-resume-portrait/SKILL.md) |
+| <img src="../previews/wibi-style/bw-screentone-manga-portrait.jpg" width="180" alt="Wibi Style · 黑白网点漫画肖像"> | **Wibi Style · 黑白网点漫画肖像**<br>Wibi Style 官方视觉风格：把一张照片转换成黑白网点漫画肖像。适合单人自拍、生活半身照、对镜拍或街角通勤抓拍，重绘为 3:4 竖版高反差黑白日本青年漫画肖像，真网点颗粒配果断墨线。适用于用户要求黑白网点漫画肖像，或明确调用 $bw-screentone | [bw-screentone-manga-portrait](../skills/bw-screentone-manga-portrait/SKILL.md) |
+| <img src="../previews/wibi-style/candy-big-head.jpg" width="180" alt="Wibi Style · 糖果大头头像"> | **Wibi Style · 糖果大头头像**<br>Wibi Style 官方视觉风格：把一张照片转换成糖果大头头像。表情有记忆点的正面或半侧脸自拍，转成薄荷糖果色大头手绘头像。适用于用户要求糖果大头头像，或明确调用 $candy-big-head 时。 | [candy-big-head](../skills/candy-big-head/SKILL.md) |
+| <img src="../previews/wibi-style/cinematic-film-still-iwai.jpg" width="180" alt="Wibi Style · 电影剧照大片·岩井俊二版"> | **Wibi Style · 电影剧照大片·岩井俊二版**<br>Wibi Style 官方视觉风格：把一张照片转换成电影剧照大片·岩井俊二版。适合日常车站、咖啡馆、对镜自拍或车窗随手拍，转为90年代日式夏日高调清透35mm电影剧照，配2.39:1宽银幕黑边与原创对白字幕。适用于用户要求电影剧照大片·岩井俊二版，或明确调用  | [cinematic-film-still-iwai](../skills/cinematic-film-still-iwai/SKILL.md) |
+| <img src="../previews/wibi-style/cinematic-film-still-kitano.jpg" width="180" alt="Wibi Style · 电影剧照大片·北野武版"> | **Wibi Style · 电影剧照大片·北野武版**<br>Wibi Style 官方视觉风格：把一张照片转换成电影剧照大片·北野武版。适合海边、港口、海岸公路、天台、咖啡馆、候车厅或电车独处随手拍，转为90年代35mm老胶片青蓝极简海岸电影剧照，16:9画布配上下等高黑边与干冷平淡字幕。适用于用户要求电影剧照大片·北 | [cinematic-film-still-kitano](../skills/cinematic-film-still-kitano/SKILL.md) |
+| <img src="../previews/wibi-style/cinematic-film-still-wes-anderson.jpg" width="180" alt="Wibi Style · 电影剧照大片·韦斯·安德森版"> | **Wibi Style · 电影剧照大片·韦斯·安德森版**<br>Wibi Style 官方视觉风格：把一张照片转换成电影剧照大片·韦斯·安德森版。适合钱汤、洗衣房、复古列车、自动售货机或日常街拍，转为五色粉彩35mm实拍复古童话电影剧照，配2.39:1宽银幕黑边与干冷幽默字幕。适用于用户要求电影剧照大片·韦斯·安德森版，或 | [cinematic-film-still-wes-anderson](../skills/cinematic-film-still-wes-anderson/SKILL.md) |
+| <img src="../previews/wibi-style/cinematic-film-still-wkw.jpg" width="180" alt="Wibi Style · 电影剧照大片·王家卫版"> | **Wibi Style · 电影剧照大片·王家卫版**<br>Wibi Style 官方视觉风格：把一张照片转换成电影剧照大片·王家卫版。适合日常街拍、对镜自拍、餐馆或车站随手拍，转为90年代港式霓虹浓彩35mm电影剧照，配2.39:1宽银幕黑边与原创对白字幕。适用于用户要求电影剧照大片·王家卫版，或明确调用 $cine | [cinematic-film-still-wkw](../skills/cinematic-film-still-wkw/SKILL.md) |
 | <img src="../previews/wibi-style/clear-sky-urban-cel.jpg" width="180" alt="Wibi Style · 晴空都市赛璐璐"> | **Wibi Style · 晴空都市赛璐璐**<br>Wibi Style 官方视觉风格：把一张照片转换成晴空都市赛璐璐。适合城市街道、建筑、旅行纪实、交通设施和环境人物照片。适用于用户要求晴空都市赛璐璐，或明确调用 $clear-sky-urban-cel 时。 | [clear-sky-urban-cel](../skills/clear-sky-urban-cel/SKILL.md) |
+| <img src="../previews/wibi-style/coarse-oil-pastel-portrait.jpg" width="180" alt="Wibi Style · 粗粒油画棒人像"> | **Wibi Style · 粗粒油画棒人像**<br>Wibi Style 官方视觉风格：把一张照片转换成粗粒油画棒人像。脸型、发型和表情特征清楚的人像或宠物近照，画成粉色纸面粗粒油画棒绘本头像。适用于用户要求粗粒油画棒人像，或明确调用 $coarse-oil-pastel-portrait 时。 | [coarse-oil-pastel-portrait](../skills/coarse-oil-pastel-portrait/SKILL.md) |
 | <img src="../previews/wibi-style/cold-blue-glitch-anime.jpg" width="180" alt="Wibi Style · 冷蓝失真动漫"> | **Wibi Style · 冷蓝失真动漫**<br>Wibi Style 官方视觉风格：把一张照片转换成冷蓝失真动漫。适合人物写真、自拍、街头抓拍、夜景生活照、姿态与情绪明确的照片。适用于用户要求冷蓝失真动漫，或明确调用 $cold-blue-glitch-anime 时。 | [cold-blue-glitch-anime](../skills/cold-blue-glitch-anime/SKILL.md) |
 | <img src="../previews/wibi-style/crayon-flat-naive.jpg" width="180" alt="Wibi Style · 蜡笔极简扁平画"> | **Wibi Style · 蜡笔极简扁平画**<br>Wibi Style 官方视觉 Skill。把用户上传的照片重绘成蜡笔极简扁平手绘时装插画：保留人物身份、姿态、服装轮廓和关键配饰，转为纯白纸面、稚拙线条、蜡笔颗粒与高饱和扁平色块。用户说“蜡笔极简扁平画”“蜡笔手绘时装插画”“极简扁平插画”或明确调用 $cr | [crayon-flat-naive](../skills/crayon-flat-naive/SKILL.md) |
 | <img src="../previews/wibi-style/cream-home-sketch.jpg" width="180" alt="Wibi Style · 奶油纸复古家居速写"> | **Wibi Style · 奶油纸复古家居速写**<br>Wibi Style 官方视觉风格：把一张照片转换成奶油纸复古家居速写。家居角落、窗边植物、茶具和日式房间等摄影；主体和陈设位置清楚。适用于用户要求奶油纸复古家居速写，或明确调用 $cream-home-sketch 时。 | [cream-home-sketch](../skills/cream-home-sketch/SKILL.md) |
 | <img src="../previews/wibi-style/cream-paper-doodle.jpg" width="180" alt="Wibi Style · 奶油纸涂鸦漫画"> | **Wibi Style · 奶油纸涂鸦漫画**<br>Wibi Style 官方视觉风格：把真实照片重画成浅暖象牙纸上的蓝黑手绘涂鸦漫画。适合表情或动作清楚的人像、人与宠物合照；用户要求奶油纸涂鸦漫画或调用 $cream-paper-doodle 时使用。 | [cream-paper-doodle](../skills/cream-paper-doodle/SKILL.md) |
 | <img src="../previews/wibi-style/dark-red-black-cel-shaded.jpg" width="180" alt="Wibi Style · 暗夜红黑赛璐璐"> | **Wibi Style · 暗夜红黑赛璐璐**<br>Wibi Style 官方视觉风格：把一张照片转换成暗夜红黑赛璐璐。轮廓清楚、适合戏剧性红黑光影的人物照片。适用于用户要求暗夜红黑赛璐璐，或明确调用 $dark-red-black-cel-shaded 时。 | [dark-red-black-cel-shaded](../skills/dark-red-black-cel-shaded/SKILL.md) |
 | <img src="../previews/wibi-style/diamond-kid-head-card.jpg" width="180" alt="Wibi Style · 钻牙萌娃大头"> | **Wibi Style · 钻牙萌娃大头**<br>Wibi Style 官方视觉风格。将单人儿童老照片重新拍摄式地转换成明亮可爱的现代儿童摄影大头卡贴，严格去掉脖子肩膀身体，并在原片露齿时制作满钻牙；生成前询问默认白色、复古大波点、柔和双色渐变、蜡笔手绘小星星、柔粉纯色五种背景。当用户要求钻牙大头、儿童头像卡 | [diamond-kid-head-card](../skills/diamond-kid-head-card/SKILL.md) |
+| <img src="../previews/wibi-style/double-exposure.jpg" width="180" alt="Wibi Style · 海面日落双重曝光"> | **Wibi Style · 海面日落双重曝光**<br>Wibi Style 官方视觉风格：把一张照片转换成海面日落双重曝光。单人轮廓清楚、留有环境融合空间的肖像或半身照，叠合成梦幻 35mm 胶片感海面日落双重曝光静帧。适用于用户要求海面日落双重曝光，或明确调用 $double-exposure 时。 | [double-exposure](../skills/double-exposure/SKILL.md) |
 | <img src="../previews/wibi-style/electric-blue-halftone-poster.jpg" width="180" alt="Wibi Style · 电蓝网点海报"> | **Wibi Style · 电蓝网点海报**<br>Wibi Style 官方视觉风格。Turn one uploaded portrait or pet headshot into a square electric-blue coarse-halftone poster with a tightly cro | [electric-blue-halftone-poster](../skills/electric-blue-halftone-poster/SKILL.md) |
+| <img src="../previews/wibi-style/embroidered-patch-portrait.jpg" width="180" alt="Wibi Style · 刺绣徽章肖像"> | **Wibi Style · 刺绣徽章肖像**<br>Wibi Style 官方视觉风格：把一张照片转换成刺绣徽章肖像。适合单人自拍、人物近景半身照或猫狗宠物特写，做成带厚实缎面锁边与中粗方向性针脚的掌心异形刺绣布贴徽章。适用于用户要求刺绣徽章肖像，或明确调用 $embroidered-patch-portrai | [embroidered-patch-portrait](../skills/embroidered-patch-portrait/SKILL.md) |
 | <img src="../previews/wibi-style/fisheye-city-cover.jpg" width="180" alt="Wibi Style · 鱼眼城市海报"> | **Wibi Style · 鱼眼城市海报**<br>Wibi Style 官方视觉风格。Use one uploaded portrait, group photo, street photo, or travel photo as a fixed editing base, add the bundled Y | [fisheye-city-cover](../skills/fisheye-city-cover/SKILL.md) |
+| <img src="../previews/wibi-style/fluorescent-retro-pop-line-art.jpg" width="180" alt="Wibi Style · 荧光复古波普线稿"> | **Wibi Style · 荧光复古波普线稿**<br>Wibi Style 官方视觉风格：把一张照片转换成荧光复古波普线稿。人物、宠物、空间、食物与产品等主体明确的照片，转译为高饱和荧光撞色与深墨轮廓线的 1:1 复古波普插画。适用于用户要求荧光复古波普线稿，或明确调用 $fluorescent-retro-po | [fluorescent-retro-pop-line-art](../skills/fluorescent-retro-pop-line-art/SKILL.md) |
+| <img src="../previews/wibi-style/gingerbread-cookie-portrait.jpg" width="180" alt="Wibi Style · 姜饼人肖像"> | **Wibi Style · 姜饼人肖像**<br>Wibi Style 官方视觉风格：把一张照片转换成姜饼人肖像。适合单人自拍、萌娃照、情侣或亲子合照，做成深棕旧木桌上带 1:1 等大奶黄压模模具与立体蛋白糖霜的手工圣诞姜饼人肖像饼干。适用于用户要求姜饼人肖像，或明确调用 $gingerbread-cooki | [gingerbread-cookie-portrait](../skills/gingerbread-cookie-portrait/SKILL.md) |
 | <img src="../previews/wibi-style/glitch-pixel-collage.jpg" width="180" alt="Wibi Style · 乱码像素拼贴"> | **Wibi Style · 乱码像素拼贴**<br>Wibi Style 官方视觉风格：把一张照片转换成乱码像素拼贴。人物、静物或色彩层次明确的照片。适用于用户要求乱码像素拼贴，或明确调用 $glitch-pixel-collage 时。 | [glitch-pixel-collage](../skills/glitch-pixel-collage/SKILL.md) |
+| <img src="../previews/wibi-style/green-pitch-wallpaper.jpg" width="180" alt="Wibi Style · 绿茵球场壁纸"> | **Wibi Style · 绿茵球场壁纸**<br>Wibi Style 官方视觉风格：把一张照片转换成绿茵球场壁纸。人物、宠物或物件的生活照，把背景换成干净的绿色球场平面，直接出 9:20 竖版手机锁屏壁纸。适用于用户要求绿茵球场壁纸，或明确调用 $green-pitch-wallpaper 时。 | [green-pitch-wallpaper](../skills/green-pitch-wallpaper/SKILL.md) |
+| <img src="../previews/wibi-style/gta-cover-collage.jpg" width="180" alt="Wibi Style · GTA主封面拼贴海报"> | **Wibi Style · GTA主封面拼贴海报**<br>Wibi Style 官方视觉风格：把一张照片转换成GTA主封面拼贴海报。适合街拍、旅行、逛店或日常随手拍，拆解为GTA VI主封面风格矢量拼贴插画海报，保留原图人物与实景。适用于用户要求GTA主封面拼贴海报，或明确调用 $gta-cover-collage  | [gta-cover-collage](../skills/gta-cover-collage/SKILL.md) |
 | <img src="../previews/wibi-style/home-journal.jpg" width="180" alt="Wibi Style · 复古家居日志"> | **Wibi Style · 复古家居日志**<br>Wibi Style 官方视觉风格：把一张照片转换成复古家居日志。家里任意角落的随手照片，客厅、卧室、咖啡台、书架都行。适用于用户要求复古家居日志，或明确调用 $home-journal 时。 | [home-journal](../skills/home-journal/SKILL.md) |
+| <img src="../previews/wibi-style/indigo-classical-engraving.jpg" width="180" alt="Wibi Style · 靛蓝古典版画"> | **Wibi Style · 靛蓝古典版画**<br>Wibi Style 官方视觉风格：把一张照片转换成靛蓝古典版画。街拍、生活纪实、人物互动与静物照片，转译为暖象牙棉纸上的深靛蓝古典刻线版画。适用于用户要求靛蓝古典版画，或明确调用 $indigo-classical-engraving 时。 | [indigo-classical-engraving](../skills/indigo-classical-engraving/SKILL.md) |
 | <img src="../previews/wibi-style/iridescent-long-exposure.jpg" width="180" alt="Wibi Style · 虹彩柔焦长曝光"> | **Wibi Style · 虹彩柔焦长曝光**<br>Wibi Style 官方视觉风格：把一张照片转换成虹彩柔焦长曝光。想要朦胧氛围的人物近景或局部特写。适用于用户要求虹彩柔焦长曝光，或明确调用 $iridescent-long-exposure 时。 | [iridescent-long-exposure](../skills/iridescent-long-exposure/SKILL.md) |
+| <img src="../previews/wibi-style/kawaii-pixelcore-y2k.jpg" width="180" alt="Wibi Style · 糖果像素 Y2K 大片"> | **Wibi Style · 糖果像素 Y2K 大片**<br>Wibi Style 官方视觉风格：把一张照片转换成糖果像素 Y2K 大片。单人全身、半身或时尚感自拍，拍成带巨型 8-bit 像素装置与原宿玩具感造型的 Y2K 时尚棚拍大片。适用于用户要求糖果像素 Y2K 大片，或明确调用 $kawaii-pixelcor | [kawaii-pixelcore-y2k](../skills/kawaii-pixelcore-y2k/SKILL.md) |
 | <img src="../previews/wibi-style/kid-head-card.jpg" width="180" alt="Wibi Style · 童年大头卡贴"> | **Wibi Style · 童年大头卡贴**<br>Wibi Style 官方视觉风格。把照片做成儿童纯大头卡贴，只保留头部、干净悬浮在纯色底上。进门先读图分两条路：儿童老照片走「钻牙萌娃」，重建成明亮可爱的现代儿童棚拍并在露齿时做满钻牙；当代自拍走「童年酷照」，把本人反推成 5–8 岁并加潮童装饰。当用户要求 | [kid-head-card](../skills/kid-head-card/SKILL.md) |
 | <img src="../previews/wibi-style/lofi-print-anime.jpg" width="180" alt="Wibi Style · 低清晰印刷感动漫"> | **Wibi Style · 低清晰印刷感动漫**<br>Wibi Style 官方视觉风格：把一张照片转换成低清晰印刷感动漫。正面、半侧脸或侧脸清楚的单人近照与自拍，表情、发型和眼镜、帽子等特征可辨。适用于用户要求低清晰印刷感动漫，或明确调用 $lofi-print-anime 时。 | [lofi-print-anime](../skills/lofi-print-anime/SKILL.md) |
 | <img src="../previews/wibi-style/marker-child-doodle.jpg" width="180" alt="Wibi Style · 马克笔童画"> | **Wibi Style · 马克笔童画**<br>Wibi Style 官方视觉风格。把用户上传的真实照片直接转换成粗轮廓、完整色块、手涂边缘的马克笔童画。用户提到马克笔童画、儿童涂鸦、粗轮廓手绘、照片变 Q 版马克笔画，或明确调用 $marker-child-doodle 时使用；只要任务是把真实照片换成这 | [marker-child-doodle](../skills/marker-child-doodle/SKILL.md) |
@@ -39,6 +56,7 @@
 | <img src="../previews/wibi-style/orange-navy-fashion.jpg" width="180" alt="Wibi Style · 橙底蓝墨时装漫画"> | **Wibi Style · 橙底蓝墨时装漫画**<br>Wibi Style 官方视觉风格：把一张照片转换成橙底蓝墨时装漫画。适合穿搭清楚的单人全身、半身与近景照片，重绘为橙底深蓝手绘时装插画；复杂多人和密集花纹仍可能不稳定。适用于用户要求橙底蓝墨时装漫画，或明确调用 $orange-navy-fashion 时。 | [orange-navy-fashion](../skills/orange-navy-fashion/SKILL.md) |
 | <img src="../previews/wibi-style/paper-flat-vignette.jpg" width="180" alt="Wibi Style · 留白平涂小景"> | **Wibi Style · 留白平涂小景**<br>Wibi Style 官方视觉风格：把一张照片转换成留白平涂小景。适合街拍、咖啡店、书店、旅行和日常人像，把人物动作与现场关系收成纸面中央的平涂小画。适用于用户要求留白平涂小景，或明确调用 $paper-flat-vignette 时。 | [paper-flat-vignette](../skills/paper-flat-vignette/SKILL.md) |
 | <img src="../previews/wibi-style/paper-portrait-cd.jpg" width="180" alt="Wibi Style · 纸上人物志·CD版"> | **Wibi Style · 纸上人物志·CD版**<br>Wibi Style 官方视觉风格：把一张照片转换成纸上人物志·CD版。适合人物日常照片：把动作与穿搭画成橙底日文扁平插画封面，装入透明 CD 盒，生成方形静态产品展示图。适用于用户要求纸上人物志·CD版，或明确调用 $paper-portrait-cd 时。 | [paper-portrait-cd](../skills/paper-portrait-cd/SKILL.md) |
+| <img src="../previews/wibi-style/pastel-neon-soft-sculpture-portrait.jpg" width="180" alt="Wibi Style · 粉彩荧光软塑人像"> | **Wibi Style · 粉彩荧光软塑人像**<br>Wibi Style 官方视觉风格：把一张照片转换成粉彩荧光软塑人像。面部特征、动作或配饰清楚的单人人像，重构为浅鲑粉底色的高饱和哑光软塑时装人偶肖像。适用于用户要求粉彩荧光软塑人像，或明确调用 $pastel-neon-soft-sculpture-port | [pastel-neon-soft-sculpture-portrait](../skills/pastel-neon-soft-sculpture-portrait/SKILL.md) |
 | <img src="../previews/wibi-style/personalized-print-ticket.jpg" width="180" alt="Wibi Style · 定制印刷票根"> | **Wibi Style · 定制印刷票根**<br>把一张人物、风景、建筑、空间、食物或日常随拍制作成中英混排的定制印刷票根。先根据照片内容动态询问，再从四套票根 Prompt 中选一套；代码产出准确文字和构图的排版导引图，然后将导引图、用户照片和印刷风格参考共同交给图像模型，生成完整票根，最后自动加入四角裁口 | [personalized-print-ticket](../skills/personalized-print-ticket/SKILL.md) |
 | <img src="../previews/wibi-style/photo-perler-charm.jpg" width="180" alt="Wibi Style · 照片拼豆挂件"> | **Wibi Style · 照片拼豆挂件**<br>Wibi Style 官方视觉风格：把一张照片转换成照片拼豆挂件。适合人物、宠物、花束、食物和轮廓清晰的物件照片。适用于用户要求照片拼豆挂件，或明确调用 $photo-perler-charm 时。 | [photo-perler-charm](../skills/photo-perler-charm/SKILL.md) |
 | <img src="../previews/wibi-style/pixel-stretch.jpg" width="180" alt="Wibi Style · 像素切片拉伸"> | **Wibi Style · 像素切片拉伸**<br>Wibi Style 官方视觉风格：把一张照片转换成像素切片拉伸。主体清楚的任意照片，人物或静物都行。适用于用户要求像素切片拉伸，或明确调用 $pixel-stretch 时。 | [pixel-stretch](../skills/pixel-stretch/SKILL.md) |
@@ -50,6 +68,7 @@
 | <img src="../previews/wibi-style/retro-table-print.jpg" width="180" alt="Wibi Style · 复古餐桌杂志"> | **Wibi Style · 复古餐桌杂志**<br>Wibi Style 官方视觉风格。把用户随手拍的餐厅打卡照、餐桌照、外卖照重新构图成红底复古杂志美食静物： 先看懂这一桌谁是主角、留白该放哪一侧、哪些器皿值得出框，再把杂乱餐厅环境换成纯正复古印刷红， 加上旧杂志扫描的颗粒与网点。适用于用户要求复古餐桌杂志、 | [retro-table-print](../skills/retro-table-print/SKILL.md) |
 | <img src="../previews/wibi-style/role-reversal-mini-mom.jpg" width="180" alt="Wibi Style · 角色颠倒·拇指妈妈"> | **Wibi Style · 角色颠倒·拇指妈妈**<br>Wibi Style 官方视觉风格：把一张照片转换成角色颠倒·拇指妈妈。适合母女或亲子室内互动生活照（中远景环境抓拍），颠倒角色体型为大头萌娃女儿与袖珍手办妈妈。适用于用户要求角色颠倒·拇指妈妈，或明确调用 $role-reversal-mini-mom 时。 | [role-reversal-mini-mom](../skills/role-reversal-mini-mom/SKILL.md) |
 | <img src="../previews/wibi-style/serpent-line-ink.jpg" width="180" alt="Wibi Style · 蛇发游线墨绘"> | **Wibi Style · 蛇发游线墨绘**<br>Wibi Style 官方视觉风格。把用户上传的单人头肩、近景或半身照片转换成蛇发即兴钢笔墨绘肖像：暖象牙纸留白、粗细突变的自由长线、局部浓黑与一至两个蛇首游线。适用于用户要求蛇发墨绘头像、钢笔墨绘肖像、把照片画成蛇发插画，或明确调用 $serpent-lin | [serpent-line-ink](../skills/serpent-line-ink/SKILL.md) |
+| <img src="../previews/wibi-style/summer-flat-editorial-illustration.jpg" width="180" alt="Wibi Style · 盛夏平面编辑插画"> | **Wibi Style · 盛夏平面编辑插画**<br>Wibi Style 官方视觉风格：把一张照片转换成盛夏平面编辑插画。明快户外、人像或半身日常照，重绘为带 Risograph 印刷颗粒与繁花装饰纹样的 1:1 现代平面杂志插画。适用于用户要求盛夏平面编辑插画，或明确调用 $summer-flat-edito | [summer-flat-editorial-illustration](../skills/summer-flat-editorial-illustration/SKILL.md) |
 | <img src="../previews/wibi-style/sunny-gouache.jpg" width="180" alt="Wibi Style · 晴彩手绘"> | **Wibi Style · 晴彩手绘**<br>Wibi Style 官方视觉风格：把一张照片转换成晴彩手绘。适合单人近景、半身、双人合照与服装细节清楚的生活照片，重绘为明亮细腻的时装水粉人物插画；背景会随参考装饰化，五官与文字不作精确保真。适用于用户要求晴彩手绘，或明确调用 $sunny-gouache  | [sunny-gouache](../skills/sunny-gouache/SKILL.md) |
 | <img src="../previews/wibi-style/textile-toy-portrait.jpg" width="180" alt="Wibi Style · 颗粒绒感玩偶"> | **Wibi Style · 颗粒绒感玩偶**<br>Wibi Style 官方视觉风格。把用户上传的真实照片转换成颗粒绒感玩偶肖像。只要用户提到颗粒绒感玩偶、纺织玩偶、绒面针织头像、把照片做成玩偶，或明确调用 $textile-toy-portrait，就使用本 Skill；先理解照片内容，再动态选择风格参考职 | [textile-toy-portrait](../skills/textile-toy-portrait/SKILL.md) |
 | <img src="../previews/wibi-style/underground-audition.jpg" width="180" alt="Wibi Style · 地下试镜skill"> | **Wibi Style · 地下试镜skill**<br>Wibi Style 官方视觉风格“地下试镜skill”。把一张清晰人像照片转译成纯白背景的三联模特资料卡：同一个人原地转身的三个定格——完整侧脸转向画面左侧、正面直视喊叫、完整侧脸镜像转向画面右侧——用九十年代模特试镜宝丽来快照式的机顶直闪硬光拍摄，清冷未修 | [underground-audition](../skills/underground-audition/SKILL.md) |
@@ -59,6 +78,8 @@
 | <img src="../previews/wibi-style/warm-paper-crayon-street.jpg" width="180" alt="Wibi Style · 暖纸蜡笔街拍"> | **Wibi Style · 暖纸蜡笔街拍**<br>Wibi Style 官方视觉风格。把用户上传的人物照片转换成象牙白纸面的粗蜡笔时尚编辑插画：笨拙大色块形体、符号化小脸、一处高饱和跳色和三个粗钝手写英文单词。适用于用户要求暖纸蜡笔街拍、蜡笔时装插画、把照片画成独立小刊街拍，或明确调用 $warm-paper | [warm-paper-crayon-street](../skills/warm-paper-crayon-street/SKILL.md) |
 | <img src="../previews/wibi-style/white-crayon-pet.jpg" width="180" alt="Wibi Style · 白底蜡笔宠物"> | **Wibi Style · 白底蜡笔宠物**<br>Wibi Style 官方视觉风格：把一张照片转换成白底蜡笔宠物。猫狗脸部和耳朵清楚的照片；备注写「图上写：名字」可添加姓名，眼睛与文字可能有偏差。适用于用户要求白底蜡笔宠物，或明确调用 $white-crayon-pet 时。 | [white-crayon-pet](../skills/white-crayon-pet/SKILL.md) |
 | <img src="../previews/wibi-style/wibi-frame.jpg" width="180" alt="Wibi Style · 框景漫画"> | **Wibi Style · 框景漫画**<br>Wibi Style 官方视觉风格。从用户照片中发现最有观看价值的局部事件，先给出三个具体文字候选并推荐一个，等待用户选择后，再把眼神与手势、嘴与道具、耳饰、妆容、服饰、腿鞋等高信息密度片段转译成大面积纯色留白中的复古平面漫画特写。用于需要先确认局部放大区域， | [wibi-frame](../skills/wibi-frame/SKILL.md) |
+| <img src="../previews/wibi-style/wind-swept-long-exposure.jpg" width="180" alt="Wibi Style · 风掠慢门摄影"> | **Wibi Style · 风掠慢门摄影**<br>Wibi Style 官方视觉风格：把一张照片转换成风掠慢门摄影。街拍、奔跑、骑行、旅行或日常瞬间照片，转译为带三层动静反差与自然胶片颗粒的 1:1 慢门追焦摄影。适用于用户要求风掠慢门摄影，或明确调用 $wind-swept-long-exposure 时。 | [wind-swept-long-exposure](../skills/wind-swept-long-exposure/SKILL.md) |
+| <img src="../previews/wibi-style/yarn-doll-poster.jpg" width="180" alt="Wibi Style · 毛线玩偶海报"> | **Wibi Style · 毛线玩偶海报**<br>Wibi Style 官方视觉风格：把一张照片转换成毛线玩偶海报。动作和穿搭清楚的单人照片，变成粗针织 C4D 时尚毛线玩偶并配亮黄色气泡英文大字，生成 3:4 竖版海报。适用于用户要求毛线玩偶海报，或明确调用 $yarn-doll-poster 时。 | [yarn-doll-poster](../skills/yarn-doll-poster/SKILL.md) |
 | <img src="../previews/wibi-style/yellow-chibi-doodle.jpg" width="180" alt="Wibi Style · 明黄软萌Q版手绘"> | **Wibi Style · 明黄软萌Q版手绘**<br>Wibi Style 官方视觉风格：把一张照片转换成明黄软萌Q版手绘。适合单人、双人或人宠同框的日常随手拍与自拍，重绘为明黄纯色底、2.5头身极简手账小人并配原创手写中文拼音标题。适用于用户要求明黄软萌Q版手绘，或明确调用 $yellow-chibi-dood | [yellow-chibi-doodle](../skills/yellow-chibi-doodle/SKILL.md) |
 | <img src="../previews/wibi-style/yellow-hair-doodle.jpg" width="180" alt="Wibi Style · 明黄发丝涂鸦"> | **Wibi Style · 明黄发丝涂鸦**<br>Wibi Style 官方视觉风格：把一张照片转换成明黄发丝涂鸦。适合单人近景、发型清楚的照片，转换成明黄底黑白发流头像与朱红涂鸦；帽子、多人及极短发效果尚未验证。适用于用户要求明黄发丝涂鸦，或明确调用 $yellow-hair-doodle 时。 | [yellow-hair-doodle](../skills/yellow-hair-doodle/SKILL.md) |
 
@@ -100,7 +121,7 @@
 | 艺术海报 | — | [纸雕旅行模型](../skills/papercraft-travel-diorama/SKILL.md) | 纸艺 / 立体模型 / 旅行 | [photo-to-poster](https://github.com/GZ-L/photo-to-poster-skills) |
 | 艺术海报 | — | [像素消散风景](../skills/pixel-dissolve-landscape/SKILL.md) | 像素画 / 消散 / 数字艺术 | [photo-to-poster](https://github.com/GZ-L/photo-to-poster-skills) |
 | 艺术海报 | — | [水彩旅行卡](../skills/watercolor-travel-card/SKILL.md) | 旅行 / 水彩 / 明信片 / 海报 | [photo-to-poster](https://github.com/GZ-L/photo-to-poster-skills) |
-| 海报设计 | — | [Poster Generator](../skills/poster-generator/SKILL.md) | Generates professional designer-grade posters, flyers, campaign visuals, event posters, and product posters. Use when the user asks for | [poster-generator](https://github.com/howardz27/poster-generator-skill) |
+| 海报设计 | — | [Poster Generator](../skills/poster-generator/SKILL.md) | Generates designer-grade posters, campaign key visuals, festival/holiday posters (Christmas, New Year, Spring Festival, Valentine's Day | [poster-generator](https://github.com/howardz27/poster-generator-skill) |
 | 商业人像精修 | — | [商业人像十模式精修](../skills/photo-retouch-pro/SKILL.md) | 人像精修 / 人物保真 / 去路人 / 背景更换 / 扩图 / 衣物修复 / 重布光 | [roby-photo-retouch-pro](https://github.com/robyboy888/photo-retouch-pro) |
 | 人像光影 | <img src="../previews/xxg-portrait-light/xxg-portrait-rebuild-light.jpg" width="110" alt="人像光线重建与自然补光"> | [人像光线重建与自然补光](../skills/xxg-portrait-rebuild-light/SKILL.md) | 人像 / 补光 / 闪光灯 / 直闪 / 柔光 / 逆光 / 光影重建 / 保真 | [xxg-portrait-light](https://github.com/moskoo/xxg-portrait-rebuild-light) |
 
@@ -269,32 +290,42 @@
 | xieyi-ink | 写意水墨 | [anime-image-restyle](../skills/anime-image-restyle/SKILL.md) |
 | yokai-kaidan | 和风怪谈 | [anime-image-restyle](../skills/anime-image-restyle/SKILL.md) |
 
-## Poster Generator · 20 种设计版式
+## Poster Generator · 30 种设计版式
 
 海报 Skill 内的设计风格名，可用来指导版式选择。
 
 | 标识 | 名称 | Skill |
 | --- | --- | --- |
-| art-deco-luxe | Art Deco Luxe | [poster-generator](../skills/poster-generator/SKILL.md) |
-| bauhaus-modular | Bauhaus Modular | [poster-generator](../skills/poster-generator/SKILL.md) |
-| botanical-premium | Botanical Premium | [poster-generator](../skills/poster-generator/SKILL.md) |
-| cinematic-key-art | Cinematic Key Art | [poster-generator](../skills/poster-generator/SKILL.md) |
-| constructivist-impact | Constructivist Impact | [poster-generator](../skills/poster-generator/SKILL.md) |
-| data-editorial | Data Editorial | [poster-generator](../skills/poster-generator/SKILL.md) |
-| editorial-collage | Editorial Collage | [poster-generator](../skills/poster-generator/SKILL.md) |
-| futurist-gradient | Futurist Gradient | [poster-generator](../skills/poster-generator/SKILL.md) |
-| glassmorphism-ui | Glassmorphism UI | [poster-generator](../skills/poster-generator/SKILL.md) |
-| hyperreal-product | Hyperreal Product | [poster-generator](../skills/poster-generator/SKILL.md) |
-| japanese-ma | Japanese Ma | [poster-generator](../skills/poster-generator/SKILL.md) |
-| luxury-minimal | Luxury Minimal | [poster-generator](../skills/poster-generator/SKILL.md) |
-| monochrome-typographic | Monochrome Typographic | [poster-generator](../skills/poster-generator/SKILL.md) |
-| neo-brutalist | Neo-Brutalist | [poster-generator](../skills/poster-generator/SKILL.md) |
-| organic-craft | Organic Craft | [poster-generator](../skills/poster-generator/SKILL.md) |
-| pop-commercial | Pop Commercial | [poster-generator](../skills/poster-generator/SKILL.md) |
-| retro-futurism | Retro Futurism | [poster-generator](../skills/poster-generator/SKILL.md) |
-| risograph-zine | Risograph Zine | [poster-generator](../skills/poster-generator/SKILL.md) |
-| surreal-3d-editorial | Surreal 3D Editorial | [poster-generator](../skills/poster-generator/SKILL.md) |
-| swiss-editorial | Swiss Editorial | [poster-generator](../skills/poster-generator/SKILL.md) |
+| botanical-stamp-pun | `botanical-stamp-pun`（印章拼形极简风） | [poster-generator](../skills/poster-generator/SKILL.md) |
+| cinematic-contrast | `cinematic-contrast`（电影双情绪叙事风） | [poster-generator](../skills/poster-generator/SKILL.md) |
+| cutout-layer-reveal | `cutout-layer-reveal`（切纸翻层揭秘风） | [poster-generator](../skills/poster-generator/SKILL.md) |
+| dark-brush-impact | `dark-brush-impact`（暗调笔刷冲击风） | [poster-generator](../skills/poster-generator/SKILL.md) |
+| doodle-sticker-board | `doodle-sticker-board`（手绘涂鸦贴纸风） | [poster-generator](../skills/poster-generator/SKILL.md) |
+| editorial-hero-photo | `editorial-hero-photo`（编辑型大主体商业摄影风） | [poster-generator](../skills/poster-generator/SKILL.md) |
+| envelope-card-suite | `envelope-card-suite`（信封框景邀请函风） | [poster-generator](../skills/poster-generator/SKILL.md) |
+| glassmorphism-ui | `glassmorphism-ui`（柔光毛玻璃界面风） | [poster-generator](../skills/poster-generator/SKILL.md) |
+| gouache-storybook | `gouache-storybook`（明亮水粉绘本风） | [poster-generator](../skills/poster-generator/SKILL.md) |
+| graphic-brutalism | `graphic-brutalism`（粗野平面拼贴风） | [poster-generator](../skills/poster-generator/SKILL.md) |
+| inflatable-transparent-pop | `inflatable-transparent-pop`（透明充气波普展风） | [poster-generator](../skills/poster-generator/SKILL.md) |
+| ink-wash-editorial | `ink-wash-editorial`（东方水墨留白风） | [poster-generator](../skills/poster-generator/SKILL.md) |
+| japanese-ma-minimal | `japanese-ma-minimal`（日式留白禅意风） | [poster-generator](../skills/poster-generator/SKILL.md) |
+| kinetic-action-type | `kinetic-action-type`（动感巨字景深摄影风） | [poster-generator](../skills/poster-generator/SKILL.md) |
+| liquid-mineral-tech | `liquid-mineral-tech`（暗调光影流体科技风） | [poster-generator](../skills/poster-generator/SKILL.md) |
+| luxury-editorial | `luxury-editorial`（高奢思辨杂志风） | [poster-generator](../skills/poster-generator/SKILL.md) |
+| magazine-type-layer | `magazine-type-layer`（杂志巨字穿插摄影风） | [poster-generator](../skills/poster-generator/SKILL.md) |
+| masked-letter-window | `masked-letter-window`（镂空字窗叙事风） | [poster-generator](../skills/poster-generator/SKILL.md) |
+| narrative-scroll-paint | `narrative-scroll-paint`（留白描金长卷画报风） | [poster-generator](../skills/poster-generator/SKILL.md) |
+| object-map-route | `object-map-route`（物面画布叙事风） | [poster-generator](../skills/poster-generator/SKILL.md) |
+| pop-burst-commercial | `pop-burst-commercial`（高饱和波普爆炸风） | [poster-generator](../skills/poster-generator/SKILL.md) |
+| quiet-window-luxury | `quiet-window-luxury`（自然光留白高级风） | [poster-generator](../skills/poster-generator/SKILL.md) |
+| retro-futurism | `retro-futurism`（复古未来主义风） | [poster-generator](../skills/poster-generator/SKILL.md) |
+| retro-kraft-collage | `retro-kraft-collage`（复古纸张拼贴风） | [poster-generator](../skills/poster-generator/SKILL.md) |
+| risograph-zine | `risograph-zine`（孔版油墨志风） | [poster-generator](../skills/poster-generator/SKILL.md) |
+| screenprint-silhouette | `screenprint-silhouette`（丝网版画剪影隐喻风） | [poster-generator](../skills/poster-generator/SKILL.md) |
+| surreal-macro-scale | `surreal-macro-scale`（超现实微距尺度隐喻风） | [poster-generator](../skills/poster-generator/SKILL.md) |
+| tactile-clay-diorama | `tactile-clay-diorama`（黏土微缩立体书风） | [poster-generator](../skills/poster-generator/SKILL.md) |
+| torn-horizon-travel | `torn-horizon-travel`（撕纸地平线画报风） | [poster-generator](../skills/poster-generator/SKILL.md) |
+| watercolor-field-notes | `watercolor-field-notes`（水彩博物手记风） | [poster-generator](../skills/poster-generator/SKILL.md) |
 
 ## Photo Editing Craft · 14 套修图配方
 
