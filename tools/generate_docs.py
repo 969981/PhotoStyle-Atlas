@@ -141,7 +141,7 @@ def generate():
     for skill_id, headline, intro in [
         ("image-style-transfer", "Image Style Transfer · 80 种艺术风格", "同一个 Skill 内的 80 个编号预设，不是独立安装目录。"),
         ("anime-image-restyle", "Anime Restyle · 71 种动漫风格", "使用下表中的风格 key 来指定动漫转换画风。"),
-        ("poster-generator", "Poster Generator · 20 种设计版式", "海报 Skill 内的设计风格名，可用来指导版式选择。"),
+        ("poster-generator", "Poster Generator · " + str(sum(x["skill_id"]=="poster-generator" for x in presets)) + " 种设计版式", "海报 Skill 内的设计风格名，可用来指导版式选择。"),
         ("photo-editing-craft", "Photo Editing Craft · 14 套修图配方", "这些是实际像素处理配方，而不是生成式视觉风格。"),
     ]:
         candidates = [x for x in presets if x["skill_id"] == skill_id]
