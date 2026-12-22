@@ -111,8 +111,8 @@ sources:
     ref: main
     kind: root
     target: poster-generator
-    sparse: [references]
-    include: [SKILL.md, LICENSE, references]
+    sparse: [references, scripts]
+    include: [SKILL.md, LICENSE, references, scripts]
     category: 海报设计
     license: MIT
 
