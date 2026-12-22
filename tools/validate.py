@@ -2,10 +2,30 @@
 """Validate mirrored Skill files, source licenses, image previews and style metadata."""
 import json
 import hashlib
+import re
 from pathlib import Path
 import yaml
 
 ROOT=Path(__file__).resolve().parents[1]
+
+def validate_poster_styles(root, presets):
+    """Validate the mirrored inventory against the upstream style index when present."""
+    poster = root / "skills/poster-generator"
+    keys = [x["key"] for x in presets if x["skill_id"] == "poster-generator"]
+    actual = {p.stem for p in (poster / "references/styles").glob("*.md")}
+    assert len(keys) == len(set(keys)), "duplicate poster style key"
+    assert set(keys) == actual, "poster catalogue differs from mirrored style cards"
+    index = poster / "references/style-index.md"
+    if index.is_file():
+        declared = re.findall(r"(?m)^\|\s*`([a-z0-9-]+)`\s*\|", index.read_text(encoding="utf-8"))
+        assert len(declared) >= 20 and len(declared) == len(set(declared)), "poster style index incomplete or duplicate"
+        assert set(declared) == actual, "poster style index differs from mirrored cards"
+        for helper in ("festival_year.py", "composite_overlay.py"):
+            assert (poster / "scripts" / helper).is_file(), "missing poster helper: " + helper
+    else:
+        # Preserve validation of the previous 20-style snapshot before it is synchronized.
+        assert len(actual) == 20, "legacy poster inventory differs from 20 styles"
+
 
 def main():
     sources=yaml.safe_load((ROOT/"config/sources.yaml").read_text(encoding="utf-8"))["sources"]
@@ -19,7 +39,7 @@ def main():
     assert sum(x["source_id"]=="photo-to-poster" for x in catalog)==14, "Photo-to-Poster 14 Skills incomplete"
     assert sum(x["skill_id"]=="image-style-transfer" for x in presets)==80, "80 image styles missing"
     assert sum(x["skill_id"]=="anime-image-restyle" for x in presets)==71, "71 anime styles missing"
-    assert sum(x["skill_id"]=="poster-generator" for x in presets)==20, "20 poster styles missing"
+    validate_poster_styles(ROOT, presets)
     assert sum(x["skill_id"]=="photo-editing-craft" for x in presets)==14, "14 retouch recipes missing"
     assert len(sources)==len(lock), "source lock count differs"
     new_ids={"xxg-portrait-rebuild-light", "portrait-light", "genai-portrait",
