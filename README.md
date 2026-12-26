@@ -10,9 +10,9 @@
 
 ## 收录统计
 
-- 独立安装 Skill：110
+- 独立安装 Skill：113
 - 上游来源：16
-- Wibi Style Skills：73
+- Wibi Style Skills：76
 - Image Style Transfer 内部风格预设：80
 - Anime Restyle 动漫风格 key：71
 - Poster Generator 版式：30
@@ -32,12 +32,12 @@
 | <img src="previews/wibi-style/blue-ink-line-sketch-portrait.jpg" width="145" alt="Wibi Style · 天蓝底黑墨线描肖像"> | Wibi Style · 天蓝底黑墨线描肖像 | [blue-ink-line-sketch-portrait](skills/blue-ink-line-sketch-portrait/SKILL.md) |
 | <img src="previews/wibi-style/blue-paper-manga-type.jpg" width="145" alt="Wibi Style · 蓝纸漫画大字海报"> | Wibi Style · 蓝纸漫画大字海报 | [blue-paper-manga-type](skills/blue-paper-manga-type/SKILL.md) |
 | <img src="previews/wibi-style/blue-retro-print.jpg" width="145" alt="Wibi Style · 蓝底复古印刷"> | Wibi Style · 蓝底复古印刷 | [blue-retro-print](skills/blue-retro-print/SKILL.md) |
+| <img src="previews/wibi-style/blue-scribble-anime-ink-portrait.jpg" width="145" alt="Wibi Style · 蓝橙涂鸦线动漫肖像"> | Wibi Style · 蓝橙涂鸦线动漫肖像 | [blue-scribble-anime-ink-portrait](skills/blue-scribble-anime-ink-portrait/SKILL.md) |
 | <img src="previews/wibi-style/bold-line-fashion.jpg" width="145" alt="Wibi Style · 粗线手绘穿搭插画"> | Wibi Style · 粗线手绘穿搭插画 | [bold-line-fashion](skills/bold-line-fashion/SKILL.md) |
 | <img src="previews/wibi-style/bw-editorial-resume-portrait.jpg" width="145" alt="Wibi Style · 黑白极简职业肖像"> | Wibi Style · 黑白极简职业肖像 | [bw-editorial-resume-portrait](skills/bw-editorial-resume-portrait/SKILL.md) |
 | <img src="previews/wibi-style/bw-screentone-manga-portrait.jpg" width="145" alt="Wibi Style · 黑白网点漫画肖像"> | Wibi Style · 黑白网点漫画肖像 | [bw-screentone-manga-portrait](skills/bw-screentone-manga-portrait/SKILL.md) |
 | <img src="previews/wibi-style/candy-big-head.jpg" width="145" alt="Wibi Style · 糖果大头头像"> | Wibi Style · 糖果大头头像 | [candy-big-head](skills/candy-big-head/SKILL.md) |
-| <img src="previews/wibi-style/cinematic-film-still-iwai.jpg" width="145" alt="Wibi Style · 电影剧照大片·岩井俊二版"> | Wibi Style · 电影剧照大片·岩井俊二版 | [cinematic-film-still-iwai](skills/cinematic-film-still-iwai/SKILL.md) |
-| <img src="previews/wibi-style/cinematic-film-still-kitano.jpg" width="145" alt="Wibi Style · 电影剧照大片·北野武版"> | Wibi Style · 电影剧照大片·北野武版 | [cinematic-film-still-kitano](skills/cinematic-film-still-kitano/SKILL.md) |
+| <img src="previews/wibi-style/christmas-tree-photo-sticker-poster.jpg" width="145" alt="Wibi Style · 圣诞树大头贴海报"> | Wibi Style · 圣诞树大头贴海报 | [christmas-tree-photo-sticker-poster](skills/christmas-tree-photo-sticker-poster/SKILL.md) |
 
 [查看全部 Wibi Style 风格](docs/STYLES.md#wibi-style-视觉风格)
 
@@ -66,7 +66,7 @@
 | [人像光影](docs/STYLES.md) | 1 | 闪光灯补光、逆光重建与自然肤色 |
 | [人像布光](docs/STYLES.md) | 1 | 柔雾糖水片、直闪和摄影光位配方 |
 | [人像精修](docs/STYLES.md) | 1 | 光线迁移、人物保真与背景融合 |
-| [创意风格](docs/STYLES.md) | 73 | 漫画、胶片、印刷和实验视觉 |
+| [创意风格](docs/STYLES.md) | 76 | 漫画、胶片、印刷和实验视觉 |
 | [动漫插画](docs/STYLES.md) | 1 | 动漫、国风、数字绘画 |
 | [商业人像精修](docs/STYLES.md) | 1 | 十种精修模式、身份保护、换景与扩图 |
 | [杂志排版](docs/STYLES.md) | 4 | 旅行画册、视觉日记与系列海报 |

@@ -676,7 +676,7 @@
     },
     {
       "category": "海报设计",
-      "description": "Generates designer-grade posters, campaign key visuals, festival/holiday posters (Christmas, New Year, Spring Festival, Valentine's Day), event flyers, recruitment posters, and product visuals using pure Text-Only de-themed visual grammar cards (gene-vs-variable separation) with any image-generation capability available to the host agent, plus smart reference-image routing (img2img for product/portrait/style refs; slot reservation + precision post-compositing for QR codes and strict brand logos). Use when the user asks for 海报, 节日海报, 圣诞海报, 新年海报, 春节海报, 情人节海报, 活动主视觉, 招募海报, 产品海报, 宣传图, poster, holiday poster, flyer, or campaign key visual.",
+      "description": "Generates designer-grade posters, campaign key visuals, festival/holiday posters (Christmas, New Year, Spring Festival, Valentine's Day), event flyers, recruitment posters, and product visuals using pure Text-Only de-themed visual grammar cards (gene-vs-variable separation) with any image-generation capability available to the host agent, plus high-fidelity style/layout reference transfer and smart reference-image routing (img2img with visual DNA extraction for style/layout/product/portrait refs; slot reservation + precision post-compositing for QR codes and strict brand logos). Use when the user asks for 海报, 节日海报, 圣诞海报, 新年海报, 春节海报, 情人节海报, 活动主视觉, 招募海报, 产品海报, 宣传图, poster, holiday poster, flyer, or campaign key visual.",
       "id": "poster-generator",
       "license": "MIT",
       "path": "skills/poster-generator",
@@ -685,7 +685,7 @@
       "source_repo": "howardz27/poster-generator-skill",
       "tags": [],
       "title": "Poster Generator",
-      "upstream_commit": "456744907402e6d74748630fe24329675e94f021",
+      "upstream_commit": "a4758bd3d63838c471e9d5a4d374aca2e61679a6",
       "upstream_path": ".",
       "use_cases": [],
       "version": ""
@@ -731,7 +731,7 @@
       "source_repo": "Vieeeeeee/wibi-style",
       "tags": [],
       "title": "Wibi Style · 粗线条漫画头像",
-      "upstream_commit": "37bfddc399dabb4d13505df42be6b52e5d43535e",
+      "upstream_commit": "d4f560cbe6ae236c092c621d3962264252a35c2f",
       "upstream_path": "skills/alt-manga-avatar",
       "use_cases": [],
       "version": "1.0.7"
@@ -747,7 +747,7 @@
       "source_repo": "Vieeeeeee/wibi-style",
       "tags": [],
       "title": "Wibi Style · 蜡笔手绘头像",
-      "upstream_commit": "37bfddc399dabb4d13505df42be6b52e5d43535e",
+      "upstream_commit": "d4f560cbe6ae236c092c621d3962264252a35c2f",
       "upstream_path": "skills/art-print-poster",
       "use_cases": [],
       "version": "1.0.6"
@@ -763,7 +763,7 @@
       "source_repo": "Vieeeeeee/wibi-style",
       "tags": [],
       "title": "Wibi Style · 蓝墨长比例时装速写",
-      "upstream_commit": "37bfddc399dabb4d13505df42be6b52e5d43535e",
+      "upstream_commit": "d4f560cbe6ae236c092c621d3962264252a35c2f",
       "upstream_path": "skills/blue-ink-fashion-croquis",
       "use_cases": [],
       "version": "1.0.0"
@@ -779,7 +779,7 @@
       "source_repo": "Vieeeeeee/wibi-style",
       "tags": [],
       "title": "Wibi Style · 天蓝底黑墨线描肖像",
-      "upstream_commit": "37bfddc399dabb4d13505df42be6b52e5d43535e",
+      "upstream_commit": "d4f560cbe6ae236c092c621d3962264252a35c2f",
       "upstream_path": "skills/blue-ink-line-sketch-portrait",
       "use_cases": [],
       "version": "1.0.0"
@@ -795,7 +795,7 @@
       "source_repo": "Vieeeeeee/wibi-style",
       "tags": [],
       "title": "Wibi Style · 蓝纸漫画大字海报",
-      "upstream_commit": "37bfddc399dabb4d13505df42be6b52e5d43535e",
+      "upstream_commit": "d4f560cbe6ae236c092c621d3962264252a35c2f",
       "upstream_path": "skills/blue-paper-manga-type",
       "use_cases": [],
       "version": "1.0.0"
@@ -811,10 +811,26 @@
       "source_repo": "Vieeeeeee/wibi-style",
       "tags": [],
       "title": "Wibi Style · 蓝底复古印刷",
-      "upstream_commit": "37bfddc399dabb4d13505df42be6b52e5d43535e",
+      "upstream_commit": "d4f560cbe6ae236c092c621d3962264252a35c2f",
       "upstream_path": "skills/blue-retro-print",
       "use_cases": [],
       "version": "1.0.6"
+    },
+    {
+      "category": "创意风格",
+      "description": "Wibi Style 官方视觉风格：把一张照片转换成蓝橙涂鸦线动漫肖像。适合单人自拍、半身照、戴眼镜或戴帽日常抓拍，重绘为 3:4 竖版前卫日系蓝橙涂鸦线动漫肖像，纯白底配蓝黑排线发、同心圆蓝橙眼与爆发飞线。适用于用户要求蓝橙涂鸦线动漫肖像，或明确调用 $blue-scribble-anime-ink-portrait 时。",
+      "id": "blue-scribble-anime-ink-portrait",
+      "license": "Wibi Personal Non-Commercial 1.0 + MIT tooling",
+      "path": "skills/blue-scribble-anime-ink-portrait",
+      "preview": "previews/wibi-style/blue-scribble-anime-ink-portrait.jpg",
+      "source_id": "wibi-style",
+      "source_repo": "Vieeeeeee/wibi-style",
+      "tags": [],
+      "title": "Wibi Style · 蓝橙涂鸦线动漫肖像",
+      "upstream_commit": "d4f560cbe6ae236c092c621d3962264252a35c2f",
+      "upstream_path": "skills/blue-scribble-anime-ink-portrait",
+      "use_cases": [],
+      "version": "1.0.0"
     },
     {
       "category": "创意风格",
@@ -827,7 +843,7 @@
       "source_repo": "Vieeeeeee/wibi-style",
       "tags": [],
       "title": "Wibi Style · 粗线手绘穿搭插画",
-      "upstream_commit": "37bfddc399dabb4d13505df42be6b52e5d43535e",
+      "upstream_commit": "d4f560cbe6ae236c092c621d3962264252a35c2f",
       "upstream_path": "skills/bold-line-fashion",
       "use_cases": [],
       "version": "1.0.1"
@@ -843,7 +859,7 @@
       "source_repo": "Vieeeeeee/wibi-style",
       "tags": [],
       "title": "Wibi Style · 黑白极简职业肖像",
-      "upstream_commit": "37bfddc399dabb4d13505df42be6b52e5d43535e",
+      "upstream_commit": "d4f560cbe6ae236c092c621d3962264252a35c2f",
       "upstream_path": "skills/bw-editorial-resume-portrait",
       "use_cases": [],
       "version": "1.0.0"
@@ -859,7 +875,7 @@
       "source_repo": "Vieeeeeee/wibi-style",
       "tags": [],
       "title": "Wibi Style · 黑白网点漫画肖像",
-      "upstream_commit": "37bfddc399dabb4d13505df42be6b52e5d43535e",
+      "upstream_commit": "d4f560cbe6ae236c092c621d3962264252a35c2f",
       "upstream_path": "skills/bw-screentone-manga-portrait",
       "use_cases": [],
       "version": "1.0.0"
@@ -875,8 +891,24 @@
       "source_repo": "Vieeeeeee/wibi-style",
       "tags": [],
       "title": "Wibi Style · 糖果大头头像",
-      "upstream_commit": "37bfddc399dabb4d13505df42be6b52e5d43535e",
+      "upstream_commit": "d4f560cbe6ae236c092c621d3962264252a35c2f",
       "upstream_path": "skills/candy-big-head",
+      "use_cases": [],
+      "version": "1.0.0"
+    },
+    {
+      "category": "创意风格",
+      "description": "Wibi Style 官方视觉风格：把一张照片转换成圣诞树大头贴海报。适合单人自拍、戴眼镜近照或情侣合照，做成 3:4 韩系日光圣诞树大头贴海报，保留写实五官与多变表情，配圣诞头饰与手写 Merry Christmas。适用于用户要求圣诞树大头贴海报，或明确调用 $christmas-tree-photo-sticker-poster 时。",
+      "id": "christmas-tree-photo-sticker-poster",
+      "license": "Wibi Personal Non-Commercial 1.0 + MIT tooling",
+      "path": "skills/christmas-tree-photo-sticker-poster",
+      "preview": "previews/wibi-style/christmas-tree-photo-sticker-poster.jpg",
+      "source_id": "wibi-style",
+      "source_repo": "Vieeeeeee/wibi-style",
+      "tags": [],
+      "title": "Wibi Style · 圣诞树大头贴海报",
+      "upstream_commit": "d4f560cbe6ae236c092c621d3962264252a35c2f",
+      "upstream_path": "skills/christmas-tree-photo-sticker-poster",
       "use_cases": [],
       "version": "1.0.0"
     },
@@ -891,7 +923,7 @@
       "source_repo": "Vieeeeeee/wibi-style",
       "tags": [],
       "title": "Wibi Style · 电影剧照大片·岩井俊二版",
-      "upstream_commit": "37bfddc399dabb4d13505df42be6b52e5d43535e",
+      "upstream_commit": "d4f560cbe6ae236c092c621d3962264252a35c2f",
       "upstream_path": "skills/cinematic-film-still-iwai",
       "use_cases": [],
       "version": "1.0.0"
@@ -907,10 +939,26 @@
       "source_repo": "Vieeeeeee/wibi-style",
       "tags": [],
       "title": "Wibi Style · 电影剧照大片·北野武版",
-      "upstream_commit": "37bfddc399dabb4d13505df42be6b52e5d43535e",
+      "upstream_commit": "d4f560cbe6ae236c092c621d3962264252a35c2f",
       "upstream_path": "skills/cinematic-film-still-kitano",
       "use_cases": [],
       "version": "1.0.1"
+    },
+    {
+      "category": "创意风格",
+      "description": "Wibi Style 官方视觉风格：把一张照片转换成电影剧照大片·小津安二郎版。适合地铁、客厅、工位、餐馆、超市或楼道等普通日常随手拍，转为1959年前后低机位对称、门框套框画中画与35mm复古胶片剧照，16:9等高黑边配平淡字幕。适用于用户要求电影剧照大片·小津安二郎版，或明确调用 $cinematic-film-still-ozu 时。",
+      "id": "cinematic-film-still-ozu",
+      "license": "Wibi Personal Non-Commercial 1.0 + MIT tooling",
+      "path": "skills/cinematic-film-still-ozu",
+      "preview": "previews/wibi-style/cinematic-film-still-ozu.jpg",
+      "source_id": "wibi-style",
+      "source_repo": "Vieeeeeee/wibi-style",
+      "tags": [],
+      "title": "Wibi Style · 电影剧照大片·小津安二郎版",
+      "upstream_commit": "d4f560cbe6ae236c092c621d3962264252a35c2f",
+      "upstream_path": "skills/cinematic-film-still-ozu",
+      "use_cases": [],
+      "version": "1.0.0"
     },
     {
       "category": "创意风格",
@@ -923,7 +971,7 @@
       "source_repo": "Vieeeeeee/wibi-style",
       "tags": [],
       "title": "Wibi Style · 电影剧照大片·韦斯·安德森版",
-      "upstream_commit": "37bfddc399dabb4d13505df42be6b52e5d43535e",
+      "upstream_commit": "d4f560cbe6ae236c092c621d3962264252a35c2f",
       "upstream_path": "skills/cinematic-film-still-wes-anderson",
       "use_cases": [],
       "version": "1.0.0"
@@ -939,7 +987,7 @@
       "source_repo": "Vieeeeeee/wibi-style",
       "tags": [],
       "title": "Wibi Style · 电影剧照大片·王家卫版",
-      "upstream_commit": "37bfddc399dabb4d13505df42be6b52e5d43535e",
+      "upstream_commit": "d4f560cbe6ae236c092c621d3962264252a35c2f",
       "upstream_path": "skills/cinematic-film-still-wkw",
       "use_cases": [],
       "version": "1.0.0"
@@ -955,7 +1003,7 @@
       "source_repo": "Vieeeeeee/wibi-style",
       "tags": [],
       "title": "Wibi Style · 晴空都市赛璐璐",
-      "upstream_commit": "37bfddc399dabb4d13505df42be6b52e5d43535e",
+      "upstream_commit": "d4f560cbe6ae236c092c621d3962264252a35c2f",
       "upstream_path": "skills/clear-sky-urban-cel",
       "use_cases": [],
       "version": "1.0.6"
@@ -971,7 +1019,7 @@
       "source_repo": "Vieeeeeee/wibi-style",
       "tags": [],
       "title": "Wibi Style · 粗粒油画棒人像",
-      "upstream_commit": "37bfddc399dabb4d13505df42be6b52e5d43535e",
+      "upstream_commit": "d4f560cbe6ae236c092c621d3962264252a35c2f",
       "upstream_path": "skills/coarse-oil-pastel-portrait",
       "use_cases": [],
       "version": "1.0.0"
@@ -987,7 +1035,7 @@
       "source_repo": "Vieeeeeee/wibi-style",
       "tags": [],
       "title": "Wibi Style · 冷蓝失真动漫",
-      "upstream_commit": "37bfddc399dabb4d13505df42be6b52e5d43535e",
+      "upstream_commit": "d4f560cbe6ae236c092c621d3962264252a35c2f",
       "upstream_path": "skills/cold-blue-glitch-anime",
       "use_cases": [],
       "version": "1.0.2"
@@ -1003,7 +1051,7 @@
       "source_repo": "Vieeeeeee/wibi-style",
       "tags": [],
       "title": "Wibi Style · 蜡笔极简扁平画",
-      "upstream_commit": "37bfddc399dabb4d13505df42be6b52e5d43535e",
+      "upstream_commit": "d4f560cbe6ae236c092c621d3962264252a35c2f",
       "upstream_path": "skills/crayon-flat-naive",
       "use_cases": [],
       "version": "1.0.3"
@@ -1019,7 +1067,7 @@
       "source_repo": "Vieeeeeee/wibi-style",
       "tags": [],
       "title": "Wibi Style · 奶油纸复古家居速写",
-      "upstream_commit": "37bfddc399dabb4d13505df42be6b52e5d43535e",
+      "upstream_commit": "d4f560cbe6ae236c092c621d3962264252a35c2f",
       "upstream_path": "skills/cream-home-sketch",
       "use_cases": [],
       "version": "1.0.0"
@@ -1035,7 +1083,7 @@
       "source_repo": "Vieeeeeee/wibi-style",
       "tags": [],
       "title": "Wibi Style · 奶油纸涂鸦漫画",
-      "upstream_commit": "37bfddc399dabb4d13505df42be6b52e5d43535e",
+      "upstream_commit": "d4f560cbe6ae236c092c621d3962264252a35c2f",
       "upstream_path": "skills/cream-paper-doodle",
       "use_cases": [],
       "version": "1.0.1"
@@ -1051,7 +1099,7 @@
       "source_repo": "Vieeeeeee/wibi-style",
       "tags": [],
       "title": "Wibi Style · 暗夜红黑赛璐璐",
-      "upstream_commit": "37bfddc399dabb4d13505df42be6b52e5d43535e",
+      "upstream_commit": "d4f560cbe6ae236c092c621d3962264252a35c2f",
       "upstream_path": "skills/dark-red-black-cel-shaded",
       "use_cases": [],
       "version": "1.0.6"
@@ -1067,7 +1115,7 @@
       "source_repo": "Vieeeeeee/wibi-style",
       "tags": [],
       "title": "Wibi Style · 钻牙萌娃大头",
-      "upstream_commit": "37bfddc399dabb4d13505df42be6b52e5d43535e",
+      "upstream_commit": "d4f560cbe6ae236c092c621d3962264252a35c2f",
       "upstream_path": "skills/diamond-kid-head-card",
       "use_cases": [],
       "version": "1.0.7"
@@ -1083,7 +1131,7 @@
       "source_repo": "Vieeeeeee/wibi-style",
       "tags": [],
       "title": "Wibi Style · 海面日落双重曝光",
-      "upstream_commit": "37bfddc399dabb4d13505df42be6b52e5d43535e",
+      "upstream_commit": "d4f560cbe6ae236c092c621d3962264252a35c2f",
       "upstream_path": "skills/double-exposure",
       "use_cases": [],
       "version": "1.0.0"
@@ -1099,7 +1147,7 @@
       "source_repo": "Vieeeeeee/wibi-style",
       "tags": [],
       "title": "Wibi Style · 电蓝网点海报",
-      "upstream_commit": "37bfddc399dabb4d13505df42be6b52e5d43535e",
+      "upstream_commit": "d4f560cbe6ae236c092c621d3962264252a35c2f",
       "upstream_path": "skills/electric-blue-halftone-poster",
       "use_cases": [],
       "version": "1.0.9"
@@ -1115,7 +1163,7 @@
       "source_repo": "Vieeeeeee/wibi-style",
       "tags": [],
       "title": "Wibi Style · 刺绣徽章肖像",
-      "upstream_commit": "37bfddc399dabb4d13505df42be6b52e5d43535e",
+      "upstream_commit": "d4f560cbe6ae236c092c621d3962264252a35c2f",
       "upstream_path": "skills/embroidered-patch-portrait",
       "use_cases": [],
       "version": "1.0.0"
@@ -1131,7 +1179,7 @@
       "source_repo": "Vieeeeeee/wibi-style",
       "tags": [],
       "title": "Wibi Style · 鱼眼城市海报",
-      "upstream_commit": "37bfddc399dabb4d13505df42be6b52e5d43535e",
+      "upstream_commit": "d4f560cbe6ae236c092c621d3962264252a35c2f",
       "upstream_path": "skills/fisheye-city-cover",
       "use_cases": [],
       "version": "0.13.6"
@@ -1147,7 +1195,7 @@
       "source_repo": "Vieeeeeee/wibi-style",
       "tags": [],
       "title": "Wibi Style · 荧光复古波普线稿",
-      "upstream_commit": "37bfddc399dabb4d13505df42be6b52e5d43535e",
+      "upstream_commit": "d4f560cbe6ae236c092c621d3962264252a35c2f",
       "upstream_path": "skills/fluorescent-retro-pop-line-art",
       "use_cases": [],
       "version": "1.0.0"
@@ -1163,7 +1211,7 @@
       "source_repo": "Vieeeeeee/wibi-style",
       "tags": [],
       "title": "Wibi Style · 姜饼人肖像",
-      "upstream_commit": "37bfddc399dabb4d13505df42be6b52e5d43535e",
+      "upstream_commit": "d4f560cbe6ae236c092c621d3962264252a35c2f",
       "upstream_path": "skills/gingerbread-cookie-portrait",
       "use_cases": [],
       "version": "1.0.0"
@@ -1179,7 +1227,7 @@
       "source_repo": "Vieeeeeee/wibi-style",
       "tags": [],
       "title": "Wibi Style · 乱码像素拼贴",
-      "upstream_commit": "37bfddc399dabb4d13505df42be6b52e5d43535e",
+      "upstream_commit": "d4f560cbe6ae236c092c621d3962264252a35c2f",
       "upstream_path": "skills/glitch-pixel-collage",
       "use_cases": [],
       "version": "1.0.6"
@@ -1195,7 +1243,7 @@
       "source_repo": "Vieeeeeee/wibi-style",
       "tags": [],
       "title": "Wibi Style · 绿茵球场壁纸",
-      "upstream_commit": "37bfddc399dabb4d13505df42be6b52e5d43535e",
+      "upstream_commit": "d4f560cbe6ae236c092c621d3962264252a35c2f",
       "upstream_path": "skills/green-pitch-wallpaper",
       "use_cases": [],
       "version": "1.0.0"
@@ -1211,7 +1259,7 @@
       "source_repo": "Vieeeeeee/wibi-style",
       "tags": [],
       "title": "Wibi Style · GTA主封面拼贴海报",
-      "upstream_commit": "37bfddc399dabb4d13505df42be6b52e5d43535e",
+      "upstream_commit": "d4f560cbe6ae236c092c621d3962264252a35c2f",
       "upstream_path": "skills/gta-cover-collage",
       "use_cases": [],
       "version": "1.1.0"
@@ -1227,7 +1275,7 @@
       "source_repo": "Vieeeeeee/wibi-style",
       "tags": [],
       "title": "Wibi Style · 复古家居日志",
-      "upstream_commit": "37bfddc399dabb4d13505df42be6b52e5d43535e",
+      "upstream_commit": "d4f560cbe6ae236c092c621d3962264252a35c2f",
       "upstream_path": "skills/home-journal",
       "use_cases": [],
       "version": "1.0.3"
@@ -1243,7 +1291,7 @@
       "source_repo": "Vieeeeeee/wibi-style",
       "tags": [],
       "title": "Wibi Style · 靛蓝古典版画",
-      "upstream_commit": "37bfddc399dabb4d13505df42be6b52e5d43535e",
+      "upstream_commit": "d4f560cbe6ae236c092c621d3962264252a35c2f",
       "upstream_path": "skills/indigo-classical-engraving",
       "use_cases": [],
       "version": "1.0.0"
@@ -1259,7 +1307,7 @@
       "source_repo": "Vieeeeeee/wibi-style",
       "tags": [],
       "title": "Wibi Style · 虹彩柔焦长曝光",
-      "upstream_commit": "37bfddc399dabb4d13505df42be6b52e5d43535e",
+      "upstream_commit": "d4f560cbe6ae236c092c621d3962264252a35c2f",
       "upstream_path": "skills/iridescent-long-exposure",
       "use_cases": [],
       "version": "1.0.6"
@@ -1275,7 +1323,7 @@
       "source_repo": "Vieeeeeee/wibi-style",
       "tags": [],
       "title": "Wibi Style · 糖果像素 Y2K 大片",
-      "upstream_commit": "37bfddc399dabb4d13505df42be6b52e5d43535e",
+      "upstream_commit": "d4f560cbe6ae236c092c621d3962264252a35c2f",
       "upstream_path": "skills/kawaii-pixelcore-y2k",
       "use_cases": [],
       "version": "1.0.0"
@@ -1291,7 +1339,7 @@
       "source_repo": "Vieeeeeee/wibi-style",
       "tags": [],
       "title": "Wibi Style · 童年大头卡贴",
-      "upstream_commit": "37bfddc399dabb4d13505df42be6b52e5d43535e",
+      "upstream_commit": "d4f560cbe6ae236c092c621d3962264252a35c2f",
       "upstream_path": "skills/kid-head-card",
       "use_cases": [],
       "version": "1.0.4"
@@ -1307,7 +1355,7 @@
       "source_repo": "Vieeeeeee/wibi-style",
       "tags": [],
       "title": "Wibi Style · 低清晰印刷感动漫",
-      "upstream_commit": "37bfddc399dabb4d13505df42be6b52e5d43535e",
+      "upstream_commit": "d4f560cbe6ae236c092c621d3962264252a35c2f",
       "upstream_path": "skills/lofi-print-anime",
       "use_cases": [],
       "version": "1.0.2"
@@ -1323,7 +1371,7 @@
       "source_repo": "Vieeeeeee/wibi-style",
       "tags": [],
       "title": "Wibi Style · 马克笔童画",
-      "upstream_commit": "37bfddc399dabb4d13505df42be6b52e5d43535e",
+      "upstream_commit": "d4f560cbe6ae236c092c621d3962264252a35c2f",
       "upstream_path": "skills/marker-child-doodle",
       "use_cases": [],
       "version": "1.0.1"
@@ -1339,7 +1387,7 @@
       "source_repo": "Vieeeeeee/wibi-style",
       "tags": [],
       "title": "Wibi Style · 俯拍迷你自拍",
-      "upstream_commit": "37bfddc399dabb4d13505df42be6b52e5d43535e",
+      "upstream_commit": "d4f560cbe6ae236c092c621d3962264252a35c2f",
       "upstream_path": "skills/mini-selfie",
       "use_cases": [],
       "version": "1.0.0"
@@ -1355,7 +1403,7 @@
       "source_repo": "Vieeeeeee/wibi-style",
       "tags": [],
       "title": "Wibi Style · 宠物极简线条",
-      "upstream_commit": "37bfddc399dabb4d13505df42be6b52e5d43535e",
+      "upstream_commit": "d4f560cbe6ae236c092c621d3962264252a35c2f",
       "upstream_path": "skills/minimal-pet-doodle",
       "use_cases": [],
       "version": "1.0.1"
@@ -1371,7 +1419,7 @@
       "source_repo": "Vieeeeeee/wibi-style",
       "tags": [],
       "title": "Wibi Style · 黑白漫画纯色背景",
-      "upstream_commit": "37bfddc399dabb4d13505df42be6b52e5d43535e",
+      "upstream_commit": "d4f560cbe6ae236c092c621d3962264252a35c2f",
       "upstream_path": "skills/monochrome-manga-color",
       "use_cases": [],
       "version": "1.0.0"
@@ -1387,7 +1435,7 @@
       "source_repo": "Vieeeeeee/wibi-style",
       "tags": [],
       "title": "Wibi Style · 馆藏印象油画",
-      "upstream_commit": "37bfddc399dabb4d13505df42be6b52e5d43535e",
+      "upstream_commit": "d4f560cbe6ae236c092c621d3962264252a35c2f",
       "upstream_path": "skills/museum-impression-oil",
       "use_cases": [],
       "version": "1.0.0"
@@ -1403,7 +1451,7 @@
       "source_repo": "Vieeeeeee/wibi-style",
       "tags": [],
       "title": "Wibi Style · 牛来电影海报",
-      "upstream_commit": "37bfddc399dabb4d13505df42be6b52e5d43535e",
+      "upstream_commit": "d4f560cbe6ae236c092c621d3962264252a35c2f",
       "upstream_path": "skills/niulai-movie-poster",
       "use_cases": [],
       "version": "1.0.3"
@@ -1419,7 +1467,7 @@
       "source_repo": "Vieeeeeee/wibi-style",
       "tags": [],
       "title": "Wibi Style · 牛马宇宙",
-      "upstream_commit": "37bfddc399dabb4d13505df42be6b52e5d43535e",
+      "upstream_commit": "d4f560cbe6ae236c092c621d3962264252a35c2f",
       "upstream_path": "skills/office-animals",
       "use_cases": [],
       "version": "1.1.2"
@@ -1435,7 +1483,7 @@
       "source_repo": "Vieeeeeee/wibi-style",
       "tags": [],
       "title": "Wibi Style · 橙底蓝墨时装漫画",
-      "upstream_commit": "37bfddc399dabb4d13505df42be6b52e5d43535e",
+      "upstream_commit": "d4f560cbe6ae236c092c621d3962264252a35c2f",
       "upstream_path": "skills/orange-navy-fashion",
       "use_cases": [],
       "version": "1.0.1"
@@ -1451,7 +1499,7 @@
       "source_repo": "Vieeeeeee/wibi-style",
       "tags": [],
       "title": "Wibi Style · 留白平涂小景",
-      "upstream_commit": "37bfddc399dabb4d13505df42be6b52e5d43535e",
+      "upstream_commit": "d4f560cbe6ae236c092c621d3962264252a35c2f",
       "upstream_path": "skills/paper-flat-vignette",
       "use_cases": [],
       "version": "1.0.2"
@@ -1467,7 +1515,7 @@
       "source_repo": "Vieeeeeee/wibi-style",
       "tags": [],
       "title": "Wibi Style · 纸上人物志·CD版",
-      "upstream_commit": "37bfddc399dabb4d13505df42be6b52e5d43535e",
+      "upstream_commit": "d4f560cbe6ae236c092c621d3962264252a35c2f",
       "upstream_path": "skills/paper-portrait-cd",
       "use_cases": [],
       "version": "1.0.0"
@@ -1483,7 +1531,7 @@
       "source_repo": "Vieeeeeee/wibi-style",
       "tags": [],
       "title": "Wibi Style · 粉彩荧光软塑人像",
-      "upstream_commit": "37bfddc399dabb4d13505df42be6b52e5d43535e",
+      "upstream_commit": "d4f560cbe6ae236c092c621d3962264252a35c2f",
       "upstream_path": "skills/pastel-neon-soft-sculpture-portrait",
       "use_cases": [],
       "version": "1.0.0"
@@ -1499,7 +1547,7 @@
       "source_repo": "Vieeeeeee/wibi-style",
       "tags": [],
       "title": "Wibi Style · 定制印刷票根",
-      "upstream_commit": "37bfddc399dabb4d13505df42be6b52e5d43535e",
+      "upstream_commit": "d4f560cbe6ae236c092c621d3962264252a35c2f",
       "upstream_path": "skills/personalized-print-ticket",
       "use_cases": [],
       "version": "1.2.2"
@@ -1515,7 +1563,7 @@
       "source_repo": "Vieeeeeee/wibi-style",
       "tags": [],
       "title": "Wibi Style · 照片拼豆挂件",
-      "upstream_commit": "37bfddc399dabb4d13505df42be6b52e5d43535e",
+      "upstream_commit": "d4f560cbe6ae236c092c621d3962264252a35c2f",
       "upstream_path": "skills/photo-perler-charm",
       "use_cases": [],
       "version": "1.0.6"
@@ -1531,7 +1579,7 @@
       "source_repo": "Vieeeeeee/wibi-style",
       "tags": [],
       "title": "Wibi Style · 像素切片拉伸",
-      "upstream_commit": "37bfddc399dabb4d13505df42be6b52e5d43535e",
+      "upstream_commit": "d4f560cbe6ae236c092c621d3962264252a35c2f",
       "upstream_path": "skills/pixel-stretch",
       "use_cases": [],
       "version": "1.0.6"
@@ -1547,7 +1595,7 @@
       "source_repo": "Vieeeeeee/wibi-style",
       "tags": [],
       "title": "Wibi Style · 原色硬光都市",
-      "upstream_commit": "37bfddc399dabb4d13505df42be6b52e5d43535e",
+      "upstream_commit": "d4f560cbe6ae236c092c621d3962264252a35c2f",
       "upstream_path": "skills/primary-hardlight-city",
       "use_cases": [],
       "version": "1.0.1"
@@ -1563,7 +1611,7 @@
       "source_repo": "Vieeeeeee/wibi-style",
       "tags": [],
       "title": "Wibi Style · 怪趣波普涂鸦贴纸",
-      "upstream_commit": "37bfddc399dabb4d13505df42be6b52e5d43535e",
+      "upstream_commit": "d4f560cbe6ae236c092c621d3962264252a35c2f",
       "upstream_path": "skills/quirky-pop-doodle-sticker",
       "use_cases": [],
       "version": "1.0.6"
@@ -1579,7 +1627,7 @@
       "source_repo": "Vieeeeeee/wibi-style",
       "tags": [],
       "title": "Wibi Style · 红蓝手绘时装",
-      "upstream_commit": "37bfddc399dabb4d13505df42be6b52e5d43535e",
+      "upstream_commit": "d4f560cbe6ae236c092c621d3962264252a35c2f",
       "upstream_path": "skills/red-blue-fashion-manga",
       "use_cases": [],
       "version": "1.0.1"
@@ -1595,7 +1643,7 @@
       "source_repo": "Vieeeeeee/wibi-style",
       "tags": [],
       "title": "Wibi Style · 红星太空潮流漫",
-      "upstream_commit": "37bfddc399dabb4d13505df42be6b52e5d43535e",
+      "upstream_commit": "d4f560cbe6ae236c092c621d3962264252a35c2f",
       "upstream_path": "skills/red-star-space-anime",
       "use_cases": [],
       "version": "1.0.0"
@@ -1611,7 +1659,7 @@
       "source_repo": "Vieeeeeee/wibi-style",
       "tags": [],
       "title": "Wibi Style · 复古扁平动画头",
-      "upstream_commit": "37bfddc399dabb4d13505df42be6b52e5d43535e",
+      "upstream_commit": "d4f560cbe6ae236c092c621d3962264252a35c2f",
       "upstream_path": "skills/retro-flat-anime-head",
       "use_cases": [],
       "version": "1.0.1"
@@ -1627,7 +1675,7 @@
       "source_repo": "Vieeeeeee/wibi-style",
       "tags": [],
       "title": "Wibi Style · 复古餐桌杂志",
-      "upstream_commit": "37bfddc399dabb4d13505df42be6b52e5d43535e",
+      "upstream_commit": "d4f560cbe6ae236c092c621d3962264252a35c2f",
       "upstream_path": "skills/retro-table-print",
       "use_cases": [],
       "version": "1.0.1"
@@ -1643,7 +1691,7 @@
       "source_repo": "Vieeeeeee/wibi-style",
       "tags": [],
       "title": "Wibi Style · 角色颠倒·拇指妈妈",
-      "upstream_commit": "37bfddc399dabb4d13505df42be6b52e5d43535e",
+      "upstream_commit": "d4f560cbe6ae236c092c621d3962264252a35c2f",
       "upstream_path": "skills/role-reversal-mini-mom",
       "use_cases": [],
       "version": "1.0.0"
@@ -1659,7 +1707,7 @@
       "source_repo": "Vieeeeeee/wibi-style",
       "tags": [],
       "title": "Wibi Style · 蛇发游线墨绘",
-      "upstream_commit": "37bfddc399dabb4d13505df42be6b52e5d43535e",
+      "upstream_commit": "d4f560cbe6ae236c092c621d3962264252a35c2f",
       "upstream_path": "skills/serpent-line-ink",
       "use_cases": [],
       "version": "0.1.1"
@@ -1675,7 +1723,7 @@
       "source_repo": "Vieeeeeee/wibi-style",
       "tags": [],
       "title": "Wibi Style · 盛夏平面编辑插画",
-      "upstream_commit": "37bfddc399dabb4d13505df42be6b52e5d43535e",
+      "upstream_commit": "d4f560cbe6ae236c092c621d3962264252a35c2f",
       "upstream_path": "skills/summer-flat-editorial-illustration",
       "use_cases": [],
       "version": "1.0.0"
@@ -1691,7 +1739,7 @@
       "source_repo": "Vieeeeeee/wibi-style",
       "tags": [],
       "title": "Wibi Style · 晴彩手绘",
-      "upstream_commit": "37bfddc399dabb4d13505df42be6b52e5d43535e",
+      "upstream_commit": "d4f560cbe6ae236c092c621d3962264252a35c2f",
       "upstream_path": "skills/sunny-gouache",
       "use_cases": [],
       "version": "1.0.0"
@@ -1707,7 +1755,7 @@
       "source_repo": "Vieeeeeee/wibi-style",
       "tags": [],
       "title": "Wibi Style · 颗粒绒感玩偶",
-      "upstream_commit": "37bfddc399dabb4d13505df42be6b52e5d43535e",
+      "upstream_commit": "d4f560cbe6ae236c092c621d3962264252a35c2f",
       "upstream_path": "skills/textile-toy-portrait",
       "use_cases": [],
       "version": "1.0.1"
@@ -1723,7 +1771,7 @@
       "source_repo": "Vieeeeeee/wibi-style",
       "tags": [],
       "title": "Wibi Style · 地下试镜skill",
-      "upstream_commit": "37bfddc399dabb4d13505df42be6b52e5d43535e",
+      "upstream_commit": "d4f560cbe6ae236c092c621d3962264252a35c2f",
       "upstream_path": "skills/underground-audition",
       "use_cases": [],
       "version": "1.1.6"
@@ -1739,7 +1787,7 @@
       "source_repo": "Vieeeeeee/wibi-style",
       "tags": [],
       "title": "Wibi Style · 都市机械赛璐璐",
-      "upstream_commit": "37bfddc399dabb4d13505df42be6b52e5d43535e",
+      "upstream_commit": "d4f560cbe6ae236c092c621d3962264252a35c2f",
       "upstream_path": "skills/urban-mecha-cel",
       "use_cases": [],
       "version": "1.0.1"
@@ -1755,7 +1803,7 @@
       "source_repo": "Vieeeeeee/wibi-style",
       "tags": [],
       "title": "Wibi Style · 暖彩粗线日常漫画",
-      "upstream_commit": "37bfddc399dabb4d13505df42be6b52e5d43535e",
+      "upstream_commit": "d4f560cbe6ae236c092c621d3962264252a35c2f",
       "upstream_path": "skills/warm-naive-comic",
       "use_cases": [],
       "version": "1.0.1"
@@ -1771,7 +1819,7 @@
       "source_repo": "Vieeeeeee/wibi-style",
       "tags": [],
       "title": "Wibi Style · 暖纸轻风速写",
-      "upstream_commit": "37bfddc399dabb4d13505df42be6b52e5d43535e",
+      "upstream_commit": "d4f560cbe6ae236c092c621d3962264252a35c2f",
       "upstream_path": "skills/warm-paper-breeze-sketch",
       "use_cases": [],
       "version": "1.0.0"
@@ -1787,7 +1835,7 @@
       "source_repo": "Vieeeeeee/wibi-style",
       "tags": [],
       "title": "Wibi Style · 暖纸蜡笔街拍",
-      "upstream_commit": "37bfddc399dabb4d13505df42be6b52e5d43535e",
+      "upstream_commit": "d4f560cbe6ae236c092c621d3962264252a35c2f",
       "upstream_path": "skills/warm-paper-crayon-street",
       "use_cases": [],
       "version": "1.0.1"
@@ -1803,7 +1851,7 @@
       "source_repo": "Vieeeeeee/wibi-style",
       "tags": [],
       "title": "Wibi Style · 白底蜡笔宠物",
-      "upstream_commit": "37bfddc399dabb4d13505df42be6b52e5d43535e",
+      "upstream_commit": "d4f560cbe6ae236c092c621d3962264252a35c2f",
       "upstream_path": "skills/white-crayon-pet",
       "use_cases": [],
       "version": "1.0.0"
@@ -1819,7 +1867,7 @@
       "source_repo": "Vieeeeeee/wibi-style",
       "tags": [],
       "title": "Wibi Style · 框景漫画",
-      "upstream_commit": "37bfddc399dabb4d13505df42be6b52e5d43535e",
+      "upstream_commit": "d4f560cbe6ae236c092c621d3962264252a35c2f",
       "upstream_path": "skills/wibi-frame",
       "use_cases": [],
       "version": "1.4.1"
@@ -1835,7 +1883,7 @@
       "source_repo": "Vieeeeeee/wibi-style",
       "tags": [],
       "title": "Wibi Style · 风掠慢门摄影",
-      "upstream_commit": "37bfddc399dabb4d13505df42be6b52e5d43535e",
+      "upstream_commit": "d4f560cbe6ae236c092c621d3962264252a35c2f",
       "upstream_path": "skills/wind-swept-long-exposure",
       "use_cases": [],
       "version": "1.0.0"
@@ -1851,7 +1899,7 @@
       "source_repo": "Vieeeeeee/wibi-style",
       "tags": [],
       "title": "Wibi Style · 毛线玩偶海报",
-      "upstream_commit": "37bfddc399dabb4d13505df42be6b52e5d43535e",
+      "upstream_commit": "d4f560cbe6ae236c092c621d3962264252a35c2f",
       "upstream_path": "skills/yarn-doll-poster",
       "use_cases": [],
       "version": "1.0.0"
@@ -1867,7 +1915,7 @@
       "source_repo": "Vieeeeeee/wibi-style",
       "tags": [],
       "title": "Wibi Style · 明黄软萌Q版手绘",
-      "upstream_commit": "37bfddc399dabb4d13505df42be6b52e5d43535e",
+      "upstream_commit": "d4f560cbe6ae236c092c621d3962264252a35c2f",
       "upstream_path": "skills/yellow-chibi-doodle",
       "use_cases": [],
       "version": "1.0.0"
@@ -1883,7 +1931,7 @@
       "source_repo": "Vieeeeeee/wibi-style",
       "tags": [],
       "title": "Wibi Style · 明黄发丝涂鸦",
-      "upstream_commit": "37bfddc399dabb4d13505df42be6b52e5d43535e",
+      "upstream_commit": "d4f560cbe6ae236c092c621d3962264252a35c2f",
       "upstream_path": "skills/yellow-hair-doodle",
       "use_cases": [],
       "version": "1.0.0"
