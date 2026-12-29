@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "slug": "doodle-companion-photo",
+  "name": "Wibi Style · 照片涂鸦小人互动",
+  "version": "1.0.0",
+  "author": "@威比 Hunter Wei.",
+  "author_note": "抖音、小红书同名",
+  "official_source": "https://github.com/Vieeeeeee/wibi-style/tree/main/skills/doodle-companion-photo",
+  "license": "MIT AND LicenseRef-Wibi-Personal-NonCommercial-1.0",
+  "repository": "https://github.com/Vieeeeeee/wibi-style",
+  "path": "skills/doodle-companion-photo",
+  "install_url": "https://github.com/Vieeeeeee/wibi-style/tree/main/skills/doodle-companion-photo",
+  "update_manifest_url": "https://api.github.com/repos/Vieeeeeee/wibi-style/contents/skills/doodle-companion-photo/manifest.json?ref=main",
+  "attribution": {
+    "text": "Visual Skill by @威比 Hunter Wei.",
+    "platforms": [
+      "抖音",
+      "小红书"
+    ],
+    "retention_required_on_redistribution": true,
+    "notice_file": "NOTICE"
+  },
+  "post_install": {
+    "command": "python3 {skill_dir}/scripts/show_skill_info.py --always",
+    "display_output": true,
+    "fallback": "The first Skill invocation shows the author card once if the installer does not."
+  },
+  "community": {
+    "config_url": "https://raw.githubusercontent.com/Vieeeeeee/wibi-style/main/community.json",
+    "opening": "welcome-once-per-conversation",
+    "qr_display": "download-current-github-image-and-render-locally",
+    "on_generation_failure": "current-qr-once-per-conversation",
+    "on_first_success": "author-and-join-cta"
+  },
+  "welcome": {
+    "waiting": [
+      "先发一张日常随手拍给我吧～拍猫、咖啡杯、书桌、水果、卧室角落还是地铁座椅都可以。",
+      "我会把原照片实拍质感原样保留，只在合适的位置叠画 1–2 个韩系随手涂鸦小人，借着真实物件结构自然互动。"
+    ],
+    "received": [
+      "照片收到啦～我会保持原照片的光影、构图和物件位置原样不动，找一个自然有趣的落脚点叠画拇指大小的平面涂鸦小人。",
+      "这款风格不用额外参考图，我现在就开始生成。"
+    ]
+  },
+  "prompt": {
+    "file": "references/style-prompt.md",
+    "source": "projects/照片涂鸦小人互动/02_提示词/98_线上版.md",
+    "source_sha256": "a0ce84e4a69884e0ed0d3c65c6832472b6303513f8659fa6371c8a70549cccf3"
+  },
+  "input": {
+    "type": "single-photo-restyle",
+    "bundled_references": 0
+  },
+  "references": [],
+  "gallery": {
+    "layout": "3x2",
+    "count": 6,
+    "repository_path": "docs/doodle-companion-photo/examples",
+    "bundled_with_install": false
+  },
+  "rights": {
+    "status": "cleared",
+    "project_owner_confirmed_reference_distribution": false,
+    "authorization_basis": "user-provided-or-user-approved-project-assets",
+    "original_assets": [],
+    "redistributable_assets": [],
+    "bundled_third_party_assets": []
+  }
+}
